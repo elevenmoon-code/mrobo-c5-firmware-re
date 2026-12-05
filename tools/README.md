@@ -10,3 +10,5 @@
 | `check_device_music_lib.py` | 读取实机 `J:/MUSIC.LIB` 并与逆向出的格式对账。 |
 
 运行环境：Windows + Python 3.11；实机操作需管理员权限。
+| `scan_module_strings.py` | 全固件字符串交叉引用：按 UI 容器 / 曲库 / 升级 / 板级 / 文件系统 / USB / 蓝牙分组输出 JSON。 |
+| `disasm_module.py` | 反汇编 yqhx 代码段（ARM Thumb），解析 PC 相对字面量并尝试解析为模块内指针；`--summary` 汇总所有模块入口与调用。 |
