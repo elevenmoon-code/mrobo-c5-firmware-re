@@ -39,7 +39,8 @@
 │   ├─ 05_实机固件提取完全指南.md  ★ 从零开始的完整提取步骤（含全部危险步骤）
 │   ├─ 06_模块结构与字符串交叉引用.md  模块布局、STY 引用、.LIB 表定位
 │   ├─ 07_内核加载器与模块注册表.md  加载器、AP 注册表、内核服务表
-│   └─ 08_模块体量、SVC与overlay证据.md  overlay thunk、SVC ABI、KER_INIT 入口
+│   ├─ 08_模块体量、SVC与overlay证据.md  overlay thunk、SVC ABI、KER_INIT 入口
+│   └─ 09_SVC系统调用表.md                KER_DATA 256 项分发表 + 首批函数命名
 ├─ tools/
 │   ├─ extract_atj2157.py          实机提取驱动（分阶段可重跑）
 │   ├─ build_arm_payloads.py       Zig 交叉编译 ARM payload

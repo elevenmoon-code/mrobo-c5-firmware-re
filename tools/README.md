@@ -15,3 +15,4 @@
 | `analyze_module.py` | 全量 Thumb 反汇编：非法码跳过、函数切分、PC 相对字面量解析为 code/data 指针，输出标注文本 + JSON。 |
 | `analyze_layout.py` | 模块体量核算（头部描述段 vs 追加区）+ 内核服务表映射。 |
 | `scan_svc.py` | 扫 SVC 调用（0xDFxx）并解码 KER_INIT 服务入口向量表。 |
+| `map_syscalls.py` | 把 KER_DATA.BIN 的 256 项 SVC 分发表映射到 KER_TEXT 处理函数并标注已知库函数。 |
