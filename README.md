@@ -44,7 +44,8 @@
 │   ├─ 10_内核启动路径与RAM布局.md         KER_INIT 启动流程、内核数据区、0x12xxxx 疑点
 │   ├─ 11_ADFU_RAM全景与内核基址修正.md     RAM 至少 1.25MB、KER_INIT@0x108000、FAT 缓存
 │   ├─ 12_STY资源类型全解_位图与语言表.md   kind=1 语言表、28 语言槽、1003 张位图
-│   └─ 13_CONFIG_BIN编译格式.md            cfg 容器、range/enum/string 编码、安全改法
+│   ├─ 13_CONFIG_BIN编译格式.md            cfg 容器、range/enum/string 编码、安全改法
+│   └─ 14_LFI重打包.md                    等长替换 + 三层校验，round-trip 哈希一致
 ├─ tools/
 │   ├─ extract_atj2157.py          实机提取驱动（分阶段可重跑）
 │   ├─ build_arm_payloads.py       Zig 交叉编译 ARM payload
