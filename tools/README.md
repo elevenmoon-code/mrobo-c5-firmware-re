@@ -12,3 +12,4 @@
 运行环境：Windows + Python 3.11；实机操作需管理员权限。
 | `scan_module_strings.py` | 全固件字符串交叉引用：按 UI 容器 / 曲库 / 升级 / 板级 / 文件系统 / USB / 蓝牙分组输出 JSON。 |
 | `disasm_module.py` | 反汇编 yqhx 代码段（ARM Thumb），解析 PC 相对字面量并尝试解析为模块内指针；`--summary` 汇总所有模块入口与调用。 |
+| `analyze_module.py` | 全量 Thumb 反汇编：非法码跳过、函数切分、PC 相对字面量解析为 code/data 指针，输出标注文本 + JSON。 |
