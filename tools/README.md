@@ -16,3 +16,5 @@
 | `analyze_layout.py` | 模块体量核算（头部描述段 vs 追加区）+ 内核服务表映射。 |
 | `scan_svc.py` | 扫 SVC 调用（0xDFxx）并解码 KER_INIT 服务入口向量表。 |
 | `map_syscalls.py` | 把 KER_DATA.BIN 的 256 项 SVC 分发表映射到 KER_TEXT 处理函数并标注已知库函数。 |
+| `sty_scan.py` | 逐槽位独立校验 STY，导出全部可解 RGB565 位图并去重。 |
+| `sty_strings.py` | 提取 STY kind=1 的 UTF-16LE 语言字符串表（28 语言槽）。 |
