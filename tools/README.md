@@ -18,3 +18,4 @@
 | `map_syscalls.py` | 把 KER_DATA.BIN 的 256 项 SVC 分发表映射到 KER_TEXT 处理函数并标注已知库函数。 |
 | `sty_scan.py` | 逐槽位独立校验 STY，导出全部可解 RGB565 位图并去重。 |
 | `sty_strings.py` | 提取 STY kind=1 的 UTF-16LE 语言字符串表（28 语言槽）。 |
+| `config_tool.py` | 解析/修改 CONFIG.BIN（cfg 容器 + range/enum/string 编码），支持 --set 打补丁。 |
