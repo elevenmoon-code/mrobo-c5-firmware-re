@@ -21,3 +21,4 @@
 | `config_tool.py` | 解析/修改 CONFIG.BIN（cfg 容器 + range/enum/string 编码），支持 --set 打补丁。 |
 | `lfi_repack.py` | LFI 重打包：等长替换文件并重算逐文件/目录/头三层校验。 |
 | `sty_patch.py` | 原地替换 STY 语言表中的一条 UTF-16LE 文案（长度不超槽位，不改文件大小）。 |
+| `lfi_rebuild.py` | 变长重建 LFI：任意尺寸替换 + payload 重排 + 三层校验（零改动 round-trip 与原件逐字节一致）。 |
