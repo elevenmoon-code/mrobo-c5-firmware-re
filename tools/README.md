@@ -1,0 +1,12 @@
+# tools
+
+| 脚本 | 用途 |
+| --- | --- |
+| `extract_atj2157.py` | 实机提取驱动：switch / brec / lfi / mem / reset / verify 分阶段可重跑。**每次调用强制前置 `chip 2157 blk_size 0x4000`**（见 docs/05 事故复盘）。 |
+| `build_arm_payloads.py` | 用 Zig 0.15.2 交叉编译 `adfus/nandread/nandhwsc`（thumb-freestanding-eabi, cortex_m3），输出带 SHA-256 的清单。 |
+| `inventory_lfi.py` | LFI 校验 + 133 文件清单（偏移/长度/校验和/yqhx 头），不依赖设备。 |
+| `parse_boot_records.py` | 解析 MBREC/BREC：NAND 几何、固件大小、校验和。 |
+| `sty_tool.py` | RU3 `.STY` 解析与 RGB565 → PNG 导出。 |
+| `check_device_music_lib.py` | 读取实机 `J:/MUSIC.LIB` 并与逆向出的格式对账。 |
+
+运行环境：Windows + Python 3.11；实机操作需管理员权限。

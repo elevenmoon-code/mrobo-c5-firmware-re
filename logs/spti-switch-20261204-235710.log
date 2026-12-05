@@ -1,0 +1,33 @@
+{
+  "time": "2026-12-04T23:57:10.579867+08:00",
+  "source_commit": "007efc82eccdf40f096d33310340d1763f70f531",
+  "commands": [
+    {
+      "cdb": "cc0000000000000b0000000000000000",
+      "ok": true,
+      "scsi_status": 0,
+      "sense": "0000000000000000000000000000000000000000000000000000000000000000",
+      "winerror": 0,
+      "data": "414354494f4e5355534244"
+    },
+    {
+      "cdb": "cb210000000000020000000000000000",
+      "ok": true,
+      "scsi_status": 0,
+      "sense": "0000000000000000000000000000000000000000000000000000000000000000",
+      "winerror": 0,
+      "data": "ff00"
+    }
+  ],
+  "devices_before": [
+    {
+      "instance_id": "USB\\VID_10D6&PID_1101\\<usb-serial-redacted>",
+      "description": "USB \u5927\u5bb9\u91cf\u5b58\u50a8\u8bbe\u5907",
+      "service": "USBSTOR",
+      "hardware_ids": "USB\\VID_10D6&PID_1101&REV_0100"
+    }
+  ],
+  "storage_descriptor_hex": "280000007a00000000000100480000005100000062000000670000000700000024000000008000011f000000414354494f4e5320555342204449534b20464f4220322e3030003030414354494f4e532000555342204449534b20464f4220322e3000300030300059583435313234383241444630464545453000",
+  "mode_switch_reply_expected": true,
+  "outcome": "mode-switch-command-sent"
+}

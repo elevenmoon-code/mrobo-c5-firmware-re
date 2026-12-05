@@ -1,0 +1,78 @@
+{
+  "device": {
+    "brand": "mrobo",
+    "model": "C5",
+    "nominal_gb": 8,
+    "usb_normal": "10D6:1101",
+    "usb_adfu": "10D6:10D6",
+    "firmware_screen_version": "V2-26-05-23",
+    "board_string": "MB_M3_215A",
+    "serial_string": "<serial-redacted>",
+    "soc": "ATJ2157 (Actions, ARMv7-M Thumb)",
+    "firmware_evidence": {
+      "file": "SETTING.AP",
+      "offset": 22732
+    }
+  },
+  "nand": {
+    "page_bytes": 8192,
+    "pages_per_block": 256,
+    "block_bytes": 2097152,
+    "blocks": 4096,
+    "total_bytes": 8589934592,
+    "mbrec_sha256": "ea9c1e767e2eca8f87fdb725a1a8f6ef32e310188b57a3eece1de639a2a7f22c",
+    "brec_sha256": "17f625672e1ec968c30b7c8b6a612fceac9b048d00cb1f4f13cf81f11ae39c80"
+  },
+  "firmware": {
+    "lfi_version": "1.101.56",
+    "lfi_raw_bytes": 50331648,
+    "lfi_raw_sha256": "991b13a3c9b170790882531f3f7a5dd7ae4bfb07e7f1308d1e21d7b16ea170d6",
+    "lfi_repaired_bytes": 24817664,
+    "lfi_repaired_sha256": "3f37e29aabb5f54017fcc8527da29faf02752327af6e8c2650010840aede5408",
+    "files": 133,
+    "yqhx_modules": 55,
+    "module_types": {
+      "D": 18,
+      "A": 16,
+      "P": 21
+    }
+  },
+  "artifacts": {
+    "mbrec0.bin": {
+      "bytes": 1024,
+      "sha256": "ea9c1e767e2eca8f87fdb725a1a8f6ef32e310188b57a3eece1de639a2a7f22c"
+    },
+    "mbrec1.bin": {
+      "bytes": 1024,
+      "sha256": "ea9c1e767e2eca8f87fdb725a1a8f6ef32e310188b57a3eece1de639a2a7f22c"
+    },
+    "brec0.bin": {
+      "bytes": 88576,
+      "sha256": "17f625672e1ec968c30b7c8b6a612fceac9b048d00cb1f4f13cf81f11ae39c80"
+    },
+    "brec1.bin": {
+      "bytes": 88576,
+      "sha256": "17f625672e1ec968c30b7c8b6a612fceac9b048d00cb1f4f13cf81f11ae39c80"
+    },
+    "sram-00100000-128k.bin": {
+      "bytes": 131072,
+      "sha256": "6d41f26e59d7df84f6aa9a924fc4ca81a1644ff4d157543f4542a2730b46d329"
+    },
+    "rom-00000000-256k.bin": {
+      "bytes": 262144,
+      "sha256": "c5a69ff0e70ae53c234ed3b0fdb3a06f2fca8d62f6c83fb11619374e3b3ee71f"
+    },
+    "lfi_raw.bin": {
+      "bytes": 50331648,
+      "sha256": "991b13a3c9b170790882531f3f7a5dd7ae4bfb07e7f1308d1e21d7b16ea170d6"
+    },
+    "lfi_repaired.bin": {
+      "bytes": 24817664,
+      "sha256": "3f37e29aabb5f54017fcc8527da29faf02752327af6e8c2650010840aede5408"
+    },
+    "lfi-inventory.json": {
+      "bytes": 77417,
+      "sha256": "7d5d8616391e64f63b52477e31af8357100436d6ea1daae208ebcb1f9996869b"
+    }
+  }
+}

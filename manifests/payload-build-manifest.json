@@ -1,0 +1,84 @@
+{
+  "toolchain": {
+    "zig": "F:\\AAAAAGPTwork\\results\\mp3-firmware\\toolchain\\zig-x86_64-windows-0.15.2\\zig.exe",
+    "version": "0.15.2"
+  },
+  "target": [
+    "-target",
+    "thumb-freestanding-eabi",
+    "-mcpu=cortex_m3"
+  ],
+  "cflags": [
+    "-target",
+    "thumb-freestanding-eabi",
+    "-mcpu=cortex_m3",
+    "-Oz",
+    "-fPIE",
+    "-ffreestanding",
+    "-fno-strict-aliasing",
+    "-fno-stack-protector",
+    "-fno-unwind-tables",
+    "-fno-asynchronous-unwind-tables",
+    "-Wall",
+    "-Wextra",
+    "-std=c99"
+  ],
+  "ldflags": [
+    "-target",
+    "thumb-freestanding-eabi",
+    "-mcpu=cortex_m3",
+    "-nostdlib",
+    "-nostartfiles",
+    "-nodefaultlibs",
+    "-Wl,-z,notext"
+  ],
+  "linker_script": "F:\\AAAAAGPTwork\\results\\mp3-firmware\\actions-flash-reference\\payload_arm\\simple.ld",
+  "linker_script_sha256": "b76ce332dfe27a983ecefa412c7d83d0e27d26483259ceb8e094b1db2a5a8a98",
+  "payloads": [
+    {
+      "name": "adfus",
+      "link_address": "0x118000",
+      "entry": "0x118001",
+      "bytes": 1128,
+      "sha256": "800c4aea9c56db00f73473747f25cbef081ad486a621efc948da119e56fdbe2b",
+      "source": "F:\\AAAAAGPTwork\\results\\mp3-firmware\\actions-flash-reference\\payload_arm\\adfus.c",
+      "source_sha256": "f18b0037f93d36f4c5cd63c266b8027721ac1b11c6687ca745d0801b3fb07d86",
+      "linker_script": "F:\\AAAAAGPTwork\\results\\mp3-firmware\\atj2157-build\\adfus.ld",
+      "linker_script_sha256": "8837495bbe55218f0e186c4f06b3a8250cbd7bd5a14cf6b651e3d771aca17d67",
+      "linked_objects": {
+        "start.o": "7f012459e8c0484e2a592a131ff7f9b7655ec687fa353be2d16999bd1d2106df",
+        "adfus.o": "63f90af121bd783c56acdc193f8323cfeca51b850f7a1933c2ad4621c6c8863c"
+      }
+    },
+    {
+      "name": "nandread",
+      "link_address": "0x11e000",
+      "entry": "0x11e001",
+      "bytes": 2220,
+      "sha256": "f646881aaeb101a68825b2c898d781e2a475c8d117e522b78dadc14e22904210",
+      "source": "F:\\AAAAAGPTwork\\results\\mp3-firmware\\actions-flash-reference\\payload_arm\\nandread.c",
+      "source_sha256": "819d4cb0195056be04e64761c8393825a52383a0ec1040aecffa0a86a7e8c263",
+      "linker_script": "F:\\AAAAAGPTwork\\results\\mp3-firmware\\atj2157-build\\nandread.ld",
+      "linker_script_sha256": "abd156f961c22d0f3b4ecd14db61af997a06fbbd293c4718c77b7d914830a783",
+      "linked_objects": {
+        "start.o": "7f012459e8c0484e2a592a131ff7f9b7655ec687fa353be2d16999bd1d2106df",
+        "nandread.o": "43e9222e429dd62966b883b3874b7df911f1b1bad4df98f8295d0b3fee486402"
+      }
+    },
+    {
+      "name": "nandhwsc",
+      "link_address": "0x11e000",
+      "entry": "0x11e001",
+      "bytes": 565,
+      "sha256": "9c47ce17ff9bf2eba83be369402758c376653d42fe6ea6c99ddab28a0e281099",
+      "source": "F:\\AAAAAGPTwork\\results\\mp3-firmware\\actions-flash-reference\\payload_arm\\nandhwsc.c",
+      "source_sha256": "25c76302c69ec9c0ad273df86a303a8d239fe1d13d5fa37f3089f4e3a48e1509",
+      "linker_script": "F:\\AAAAAGPTwork\\results\\mp3-firmware\\atj2157-build\\nandhwsc.ld",
+      "linker_script_sha256": "abd156f961c22d0f3b4ecd14db61af997a06fbbd293c4718c77b7d914830a783",
+      "linked_objects": {
+        "start.o": "7f012459e8c0484e2a592a131ff7f9b7655ec687fa353be2d16999bd1d2106df",
+        "nandhwsc.o": "9bed9449629886e39164acc5d4d1b6013ce9a88d4a99eabdadec0218fa707ce9"
+      }
+    }
+  ]
+}

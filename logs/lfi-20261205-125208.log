@@ -1,0 +1,27 @@
+firmware size = 0x17ab000
+0x2500: ff 40 0e 00  00 00 00 00
+0x2600: ff 40 0f 00  00 00 00 00
+0x2700: ff 40 10 00  00 00 00 00
+0x2800: ff 40 11 00  00 00 00 00
+0x2900: ff 40 12 00  00 00 00 00
+0x2a00: ff 40 13 00  00 00 00 00
+0x2b00: ff 40 14 00  00 00 00 00
+0x2c00: ff 40 15 00  00 00 00 00
+0x2d00: ff 40 16 00  00 00 00 00
+0x2e00: ff 40 17 00  00 00 00 00
+0x3500: ff 40 0c 00  00 00 00 00
+0xfe200: ff 40 00 00  00 00 00 00
+0xfe300: ff 40 0d 00  00 00 00 00
+0xfe400: ff 40 01 00  00 00 00 00
+0xfe500: ff 40 02 00  00 00 00 00
+0xfe600: ff 40 03 00  00 00 00 00
+0xfe700: ff 40 04 00  00 00 00 00
+0xfe800: ff 40 05 00  00 00 00 00
+0xfe900: ff 40 06 00  00 00 00 00
+0xfea00: ff 40 07 00  00 00 00 00
+0xfeb00: ff 40 08 00  00 00 00 00
+0xfec00: ff 40 09 00  00 00 00 00
+0xfed00: ff 40 0a 00  00 00 00 00
+0xfee00: ff 40 0b 00  00 00 00 00
+The raw LFI dump should contain two copies of the firmware, both may be corrupted in different places, use this command to check and repair the LFI:
+  ./fwhelper <lfi_raw.bin> lfi_repair 0xbd58 0x100 0x2000 <lfi_out.bin>

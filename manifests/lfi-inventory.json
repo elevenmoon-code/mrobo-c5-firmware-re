@@ -1,0 +1,2957 @@
+{
+  "image": "atj2157-build\\nand-dump\\lfi_repaired.bin",
+  "bytes": 24817664,
+  "sha256": "3f37e29aabb5f54017fcc8527da29faf02752327af6e8c2650010840aede5408",
+  "magic": "0x0ff0aa55",
+  "lfi_version": "1.101.56",
+  "header_checksum": {
+    "stored": "0x9600",
+    "calculated": "0x9600"
+  },
+  "header_checksum_ok": true,
+  "dir_checksum": {
+    "stored": "0x80beb178",
+    "calculated": "0x80beb178"
+  },
+  "dir_checksum_ok": true,
+  "file_count": 133,
+  "files": [
+    {
+      "dir_offset": "0x200",
+      "name": "KERNEL.DRV",
+      "offset": 8192,
+      "sectors": 16,
+      "size": 74240,
+      "checksum_stored": "0x0d74b152",
+      "sha256": "e744efe63fe4826fb422df27632b874528b44e388301c759b76cb56ea2bfe3fa",
+      "checksum_calc": "0x0d74b152",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 15,
+        "code": {
+          "offset": 512,
+          "size": 16276,
+          "base": 1154944
+        },
+        "data": {
+          "offset": 20992,
+          "size": 712,
+          "base": 2104832
+        },
+        "init": "0x0",
+        "exit": "0x0",
+        "export": "0x108001",
+        "extra": {
+          "offset": 26112,
+          "size": 41472
+        }
+      }
+    },
+    {
+      "dir_offset": "0x220",
+      "name": "KER_TEXT.BIN",
+      "offset": 82432,
+      "sectors": 161,
+      "size": 16384,
+      "checksum_stored": "0xec6fb5dc",
+      "sha256": "c8f2efa0d22b0d744bae06098ad93e855daca51163c3dc20891ba58f4860beb4",
+      "checksum_calc": "0xec6fb5dc",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x240",
+      "name": "KER_INIT.BIN",
+      "offset": 98816,
+      "sectors": 193,
+      "size": 2560,
+      "checksum_stored": "0xdff6c22e",
+      "sha256": "d7656abea3d5bab031962609501b4b41e8e875e18f82a984d009c02fd9a8e50d",
+      "checksum_calc": "0xdff6c22e",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x260",
+      "name": "KER_DATA.BIN",
+      "offset": 101376,
+      "sectors": 198,
+      "size": 1024,
+      "checksum_stored": "0xa0b8a615",
+      "sha256": "8fd3645da2f0dc4a87e1bc9e81d7022eb4a04e1801c531be91cd0014abb6c043",
+      "checksum_calc": "0xa0b8a615",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x280",
+      "name": "FMTDATA.BIN",
+      "offset": 102400,
+      "sectors": 200,
+      "size": 7168,
+      "checksum_stored": "0x86c8ecea",
+      "sha256": "6a2b5dfe9373a77ed523f8cd6fa1499f755cf3d6888f0aabcfcc317f09c2480e",
+      "checksum_calc": "0x86c8ecea",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x2a0",
+      "name": "CARD.DRV",
+      "offset": 109568,
+      "sectors": 214,
+      "size": 12288,
+      "checksum_stored": "0x4aafed63",
+      "sha256": "54d326b109a24dd533e8d8c61c1abd1f782813b2c953138227136993a4f9aa3c",
+      "checksum_calc": "0x4aafed63",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 1,
+        "code": {
+          "offset": 2048,
+          "size": 3636,
+          "base": 1171968
+        },
+        "data": {
+          "offset": 6144,
+          "size": 8,
+          "base": 2110976
+        },
+        "bss": {
+          "size": 104,
+          "base": 2110984
+        },
+        "init": "0x8800989",
+        "exit": "0x10800051",
+        "export": "0x11f014",
+        "extra": {
+          "offset": 8192,
+          "size": 10240
+        }
+      }
+    },
+    {
+      "dir_offset": "0x2c0",
+      "name": "CARDS.DRV",
+      "offset": 121856,
+      "sectors": 238,
+      "size": 12288,
+      "checksum_stored": "0x1ae9b002",
+      "sha256": "34595d91a8d886a8e9ce8770abea1ec15d405b9f9fc161fd302cb11922bc10e2",
+      "checksum_calc": "0x1ae9b002",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 1,
+        "code": {
+          "offset": 2048,
+          "size": 3020,
+          "base": 1171968
+        },
+        "data": {
+          "offset": 6144,
+          "size": 8,
+          "base": 2110976
+        },
+        "bss": {
+          "size": 96,
+          "base": 2110984
+        },
+        "init": "0x8800981",
+        "exit": "0x1080004b",
+        "export": "0x11edac",
+        "extra": {
+          "offset": 8192,
+          "size": 10240
+        }
+      }
+    },
+    {
+      "dir_offset": "0x2e0",
+      "name": "NAND.DRV",
+      "offset": 134144,
+      "sectors": 262,
+      "size": 9216,
+      "checksum_stored": "0x8329ccac",
+      "sha256": "b1032f9b16b55deb2c90b317381b27878bc19790515ac742b3138246403607af",
+      "checksum_calc": "0x8329ccac",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 0,
+        "code": {
+          "offset": 2048,
+          "size": 52,
+          "base": 2109440
+        },
+        "init": "0x8020955",
+        "exit": "0x802099f",
+        "export": "0x203000",
+        "extra": {
+          "offset": 4096,
+          "size": 5120
+        }
+      }
+    },
+    {
+      "dir_offset": "0x300",
+      "name": "UHOST.DRV",
+      "offset": 143360,
+      "sectors": 280,
+      "size": 21504,
+      "checksum_stored": "0x6ce6a648",
+      "sha256": "2a9dec157a611ccc94217144cd4179fbca572f442b79539557c4db92fd55f920",
+      "checksum_calc": "0x6ce6a648",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 2,
+        "code": {
+          "offset": 2048,
+          "size": 4088,
+          "base": 3217252352
+        },
+        "data": {
+          "offset": 6144,
+          "size": 660,
+          "base": 2680308736
+        },
+        "bss": {
+          "size": 76,
+          "base": 2680273920
+        },
+        "init": "0x12024c00",
+        "exit": "0x120a4c00",
+        "export": "0xbfc36c1c",
+        "extra": {
+          "offset": 8192,
+          "size": 13312
+        }
+      }
+    },
+    {
+      "dir_offset": "0x320",
+      "name": "FAT32N.DRV",
+      "offset": 164864,
+      "sectors": 322,
+      "size": 44032,
+      "checksum_stored": "0x047b7a7d",
+      "sha256": "36de84a72ee9bd82794b92ad1e0d7a24c976f03a70e5861f10892a56f7ae39aa",
+      "checksum_calc": "0x047b7a7d",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 3,
+        "code": {
+          "offset": 2048,
+          "size": 8812,
+          "base": 3150336
+        },
+        "data": {
+          "offset": 12288,
+          "size": 68,
+          "base": 2109184
+        },
+        "bss": {
+          "size": 2032,
+          "base": 2101760
+        },
+        "init": "0x98004e9",
+        "exit": "0x98004d9",
+        "export": "0x302f74",
+        "extra": {
+          "offset": 14336,
+          "size": 19456
+        }
+      }
+    },
+    {
+      "dir_offset": "0x340",
+      "name": "FAT16N.DRV",
+      "offset": 208896,
+      "sectors": 408,
+      "size": 44032,
+      "checksum_stored": "0x1b7c167d",
+      "sha256": "4f868ce1c9fe03af7e76e132a9557c58117a13e9a5f5cc7fdc4c398201ef29d2",
+      "checksum_calc": "0x1b7c167d",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 4,
+        "code": {
+          "offset": 2048,
+          "size": 8812,
+          "base": 3150336
+        },
+        "data": {
+          "offset": 12288,
+          "size": 68,
+          "base": 2109184
+        },
+        "bss": {
+          "size": 2032,
+          "base": 2101760
+        },
+        "init": "0xa0004e9",
+        "exit": "0xa0004d9",
+        "export": "0x302f74",
+        "extra": {
+          "offset": 14336,
+          "size": 19456
+        }
+      }
+    },
+    {
+      "dir_offset": "0x360",
+      "name": "EXFATN.DRV",
+      "offset": 252928,
+      "sectors": 494,
+      "size": 41984,
+      "checksum_stored": "0x4846ddb1",
+      "sha256": "7c611516d76b85ee39ebd6b972f28aae15614a4aa4bc572c8bba28346d27b17f",
+      "checksum_calc": "0x4846ddb1",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 5,
+        "code": {
+          "offset": 2048,
+          "size": 8680,
+          "base": 3150336
+        },
+        "data": {
+          "offset": 12288,
+          "size": 56,
+          "base": 2109184
+        },
+        "bss": {
+          "size": 2048,
+          "base": 2101760
+        },
+        "init": "0xa8004e9",
+        "exit": "0xa8004d9",
+        "export": "0x3030ec",
+        "extra": {
+          "offset": 14336,
+          "size": 19456
+        }
+      }
+    },
+    {
+      "dir_offset": "0x380",
+      "name": "FAT32S.DRV",
+      "offset": 294912,
+      "sectors": 576,
+      "size": 37888,
+      "checksum_stored": "0xd13efb00",
+      "sha256": "1857b4056a659d78eb738b022bb8f2446f2be813457c709a843ccda17b45a87c",
+      "checksum_calc": "0xd13efb00",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 3,
+        "code": {
+          "offset": 2048,
+          "size": 30556,
+          "base": 1193984
+        },
+        "data": {
+          "offset": 32768,
+          "size": 68,
+          "base": 1228800
+        },
+        "bss": {
+          "size": 2032,
+          "base": 1226752
+        },
+        "init": "0x126585",
+        "exit": "0x124b55",
+        "export": "0x12aa64",
+        "extra": {
+          "offset": 34816,
+          "size": 35840
+        }
+      }
+    },
+    {
+      "dir_offset": "0x3a0",
+      "name": "FAT16S.DRV",
+      "offset": 332800,
+      "sectors": 650,
+      "size": 37888,
+      "checksum_stored": "0xd13efc00",
+      "sha256": "e045f9cb5ba3c24a4c4ff439ac309ffed7db724dfdffd7f92ddcf3874b8171e2",
+      "checksum_calc": "0xd13efc00",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 4,
+        "code": {
+          "offset": 2048,
+          "size": 30556,
+          "base": 1193984
+        },
+        "data": {
+          "offset": 32768,
+          "size": 68,
+          "base": 1228800
+        },
+        "bss": {
+          "size": 2032,
+          "base": 1226752
+        },
+        "init": "0x126585",
+        "exit": "0x124b55",
+        "export": "0x12aa64",
+        "extra": {
+          "offset": 34816,
+          "size": 35840
+        }
+      }
+    },
+    {
+      "dir_offset": "0x3c0",
+      "name": "EXFATS.DRV",
+      "offset": 370688,
+      "sectors": 724,
+      "size": 37888,
+      "checksum_stored": "0x52da4e4d",
+      "sha256": "8bbc5a31ddf5c5b3a83d5bb11a6152414f208352c935614c0d6d978e5f185af4",
+      "checksum_calc": "0x52da4e4d",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 5,
+        "code": {
+          "offset": 2048,
+          "size": 29764,
+          "base": 1193984
+        },
+        "data": {
+          "offset": 32768,
+          "size": 56,
+          "base": 1228800
+        },
+        "bss": {
+          "size": 2048,
+          "base": 1226752
+        },
+        "init": "0x1269cd",
+        "exit": "0x124c45",
+        "export": "0x12a948",
+        "extra": {
+          "offset": 34816,
+          "size": 35840
+        }
+      }
+    },
+    {
+      "dir_offset": "0x3e0",
+      "name": "AUD_DEV.DRV",
+      "offset": 408576,
+      "sectors": 798,
+      "size": 36864,
+      "checksum_stored": "0x70d48d6d",
+      "sha256": "46d6a5ff9fddb45d715edcda140535e81391368abb2e61de56e572c2ed26c8fd",
+      "checksum_calc": "0x70d48d6d",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 11,
+        "code": {
+          "offset": 2048,
+          "size": 3156,
+          "base": 3174720
+        },
+        "data": {
+          "offset": 6144,
+          "size": 16,
+          "base": 3174144
+        },
+        "bss": {
+          "size": 552,
+          "base": 3174160
+        },
+        "init": "0x15800099",
+        "exit": "0x158000b5",
+        "export": "0x307cf4",
+        "extra": {
+          "offset": 8192,
+          "size": 12288
+        }
+      }
+    },
+    {
+      "dir_offset": "0x400",
+      "name": "MMM_ID.AL",
+      "offset": 445440,
+      "sectors": 870,
+      "size": 29696,
+      "checksum_stored": "0x31a1f510",
+      "sha256": "404e3282492a50f03f7cc5f877f3f43e4b60456f74e0a70b9b4e61f495fd1a9b",
+      "checksum_calc": "0x31a1f510",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 856,
+          "base": 1117696
+        },
+        "data": {
+          "offset": 6144,
+          "size": 116,
+          "base": 1118976
+        },
+        "bss": {
+          "size": 16,
+          "base": 1119092
+        },
+        "init": "0x19022000",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x420",
+      "name": "MMM_MP.AL",
+      "offset": 475136,
+      "sectors": 928,
+      "size": 32768,
+      "checksum_stored": "0x69db1a0a",
+      "sha256": "014440b7c24f7d087a7082e03a6c87c7ed25d7950622aa3f0c8c5c2997dd93f7",
+      "checksum_calc": "0x69db1a0a",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 1868,
+          "base": 3159552
+        },
+        "data": {
+          "offset": 6144,
+          "size": 24,
+          "base": 1275904
+        },
+        "bss": {
+          "size": 552,
+          "base": 1275928
+        },
+        "init": "0x303600",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x440",
+      "name": "MMM_MR.AL",
+      "offset": 507904,
+      "sectors": 992,
+      "size": 18432,
+      "checksum_stored": "0x9cec038e",
+      "sha256": "11fa6055d29bc274525d7e6ec293fbde7c492f90350923d89da68d0899325463",
+      "checksum_calc": "0x9cec038e",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 2020,
+          "base": 1117696
+        },
+        "data": {
+          "offset": 6144,
+          "size": 84,
+          "base": 1275904
+        },
+        "bss": {
+          "size": 856,
+          "base": 1275988
+        },
+        "init": "0x110e00",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x460",
+      "name": "MMM_VP.AL",
+      "offset": 526336,
+      "sectors": 1028,
+      "size": 16384,
+      "checksum_stored": "0xca3fa842",
+      "sha256": "bcf0f3777bd5dfc16ff8b03ff880f4fabfdd89fdca006d332187f0655edafbc9",
+      "checksum_calc": "0xca3fa842",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 9336,
+          "base": 1179648
+        },
+        "data": {
+          "offset": 14336,
+          "size": 100,
+          "base": 1189888
+        },
+        "bss": {
+          "size": 16,
+          "base": 1189988
+        },
+        "init": "0x120000",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x480",
+      "name": "ADMP3.AL",
+      "offset": 542720,
+      "sectors": 1060,
+      "size": 33792,
+      "checksum_stored": "0xb9b4a915",
+      "sha256": "df2341907fe51da19e436f273bc05f51590e9fc4a32da186dc0d55f3bafd2c96",
+      "checksum_calc": "0xb9b4a915",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 3908,
+          "base": 3161600
+        },
+        "data": {
+          "offset": 8192,
+          "size": 10136,
+          "base": 1259520
+        },
+        "init": "0x3049a9",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x4a0",
+      "name": "ADAAC.AL",
+      "offset": 576512,
+      "sectors": 1126,
+      "size": 45056,
+      "checksum_stored": "0xde86b1bb",
+      "sha256": "e261bf2a1174961b02c63eff1de2f3fa823363c32d6b73b3547de4aa84e44ad8",
+      "checksum_calc": "0xde86b1bb",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 4092,
+          "base": 3161600
+        },
+        "data": {
+          "offset": 8192,
+          "size": 12892,
+          "base": 1259520
+        },
+        "bss": {
+          "size": 4,
+          "base": 1272412
+        },
+        "init": "0x304801",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x4c0",
+      "name": "ADFLAC.AL",
+      "offset": 621568,
+      "sectors": 1214,
+      "size": 24576,
+      "checksum_stored": "0xba8e943e",
+      "sha256": "08c460cb1886f3b23ab36375a9009a9f2a10596481845e523f6829eccf398fbb",
+      "checksum_calc": "0xba8e943e",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 3384,
+          "base": 3161600
+        },
+        "bss": {
+          "size": 4,
+          "base": 3164984
+        },
+        "init": "0x304789",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x4e0",
+      "name": "ADAPE.AL",
+      "offset": 646144,
+      "sectors": 1262,
+      "size": 18432,
+      "checksum_stored": "0x2c8c3996",
+      "sha256": "423bc1af2495052a2d9d762b8517b28a56919cd915513b8ac2b1d4374e7e04f1",
+      "checksum_calc": "0x2c8c3996",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 3044,
+          "base": 3161600
+        },
+        "init": "0x304461",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x500",
+      "name": "ADOGG.AL",
+      "offset": 664576,
+      "sectors": 1298,
+      "size": 26624,
+      "checksum_stored": "0xa104aa67",
+      "sha256": "2c5464c7d5ae4db070d9b7beb359887be56f472dba0f64fff2f0a86b70820cd7",
+      "checksum_calc": "0xa104aa67",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 4008,
+          "base": 3161600
+        },
+        "data": {
+          "offset": 8192,
+          "size": 552,
+          "base": 1267712
+        },
+        "init": "0x304c59",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x520",
+      "name": "ADWMA.AL",
+      "offset": 691200,
+      "sectors": 1350,
+      "size": 33792,
+      "checksum_stored": "0x9230ca4d",
+      "sha256": "bb8c058334e3aa92d0238d9563b4edb6fc78fc5470db8e2b9a8bb877588e1903",
+      "checksum_calc": "0x9230ca4d",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 3772,
+          "base": 3161600
+        },
+        "data": {
+          "offset": 8192,
+          "size": 8504,
+          "base": 1259520
+        },
+        "init": "0x3048ad",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x540",
+      "name": "ADWAV.AL",
+      "offset": 724992,
+      "sectors": 1416,
+      "size": 11264,
+      "checksum_stored": "0x07552b71",
+      "sha256": "b06f9a65c72e4ed44c24007c1fc76fddd9293095b6c5c0d7db0905170f224afb",
+      "checksum_calc": "0x07552b71",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 4052,
+          "base": 3161600
+        },
+        "init": "0x304be9",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x560",
+      "name": "AEWAV.AL",
+      "offset": 736256,
+      "sectors": 1438,
+      "size": 8192,
+      "checksum_stored": "0xb7bef652",
+      "sha256": "51a5a3dba070d9bdd53fe6fcfd5d0d6156df4c3ee006e1a9298fb1305001f433",
+      "checksum_calc": "0xb7bef652",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 2352,
+          "base": 3161600
+        },
+        "init": "0x3043e5",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x580",
+      "name": "AEMP3.AL",
+      "offset": 744448,
+      "sectors": 1454,
+      "size": 22528,
+      "checksum_stored": "0x138059ee",
+      "sha256": "59c58677694fa16c1da5742f7851c6102bc9f1005a54b5d9a47e43e4f8d7afdb",
+      "checksum_calc": "0x138059ee",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 14296,
+          "base": 1259520
+        },
+        "data": {
+          "offset": 18432,
+          "size": 3100,
+          "base": 3161600
+        },
+        "init": "0x1349b5",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x5a0",
+      "name": "APDAE.AL",
+      "offset": 766976,
+      "sectors": 1498,
+      "size": 12288,
+      "checksum_stored": "0x22e5ac50",
+      "sha256": "cddf64b2d562feea9f25e44abe84d95ef2c12aff52cd0dfbbd68dc45b2ba40c1",
+      "checksum_calc": "0x22e5ac50",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 1860,
+          "base": 1083392
+        },
+        "data": {
+          "offset": 6144,
+          "size": 972,
+          "base": 1276928
+        },
+        "init": "0x1088cd",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x5c0",
+      "name": "FWDEC.AL",
+      "offset": 779264,
+      "sectors": 1522,
+      "size": 11264,
+      "checksum_stored": "0xc00f1a4a",
+      "sha256": "d9f8d61bb581337f7b59820d3827c7afb7863639b5d741bf4bb391c5b7bb1c2f",
+      "checksum_calc": "0xc00f1a4a",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 11,
+        "code": {
+          "offset": 2048,
+          "size": 5904,
+          "base": 3159552
+        },
+        "data": {
+          "offset": 8192,
+          "size": 1216,
+          "base": 1259520
+        },
+        "bss": {
+          "size": 5440,
+          "base": 1260736
+        },
+        "init": "0x15800001",
+        "exit": "0x15800005",
+        "export": "0x304d08"
+      }
+    },
+    {
+      "dir_offset": "0x5e0",
+      "name": "APENC.AL",
+      "offset": 790528,
+      "sectors": 1544,
+      "size": 32768,
+      "checksum_stored": "0x078d4c94",
+      "sha256": "13f5d7e8b319899c37f8afec8169fdee0d2448d67872977a57e1e2fc66e1bfab",
+      "checksum_calc": "0x078d4c94",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 11112,
+          "base": 1081344
+        },
+        "data": {
+          "offset": 16384,
+          "size": 14888,
+          "base": 1093632
+        },
+        "init": "0x10a7f5",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x600",
+      "name": "APENC_AB.AL",
+      "offset": 823296,
+      "sectors": 1608,
+      "size": 18432,
+      "checksum_stored": "0x23e6ab15",
+      "sha256": "65cf85355447dd41a53eedaf60fd84f4ea01d8201a0057b1b723f50423462d7e",
+      "checksum_calc": "0x23e6ab15",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x41",
+        "type_char": "A",
+        "group": 0,
+        "code": {
+          "offset": 4096,
+          "size": 6700,
+          "base": 1081344
+        },
+        "data": {
+          "offset": 12288,
+          "size": 4188,
+          "base": 1093632
+        },
+        "bss": {
+          "size": 6384,
+          "base": 1097820
+        },
+        "init": "0x10839b",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x620",
+      "name": "UPGRADE.STY",
+      "offset": 841728,
+      "sectors": 1644,
+      "size": 76800,
+      "checksum_stored": "0xbb8d76ad",
+      "sha256": "ea1bdbb84448737a9516fa405cbe9a7a103639474d04a80fd7142794ea215b84",
+      "checksum_calc": "0xbb8d76ad",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x640",
+      "name": "FWUPDATE.AP",
+      "offset": 918528,
+      "sectors": 1794,
+      "size": 68608,
+      "checksum_stored": "0xd7dce723",
+      "sha256": "29c41723997e7e9bea7724bb43a48586462e4e14abb3fb539aec9d4ff201a6ae",
+      "checksum_calc": "0xd7dce723",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 1564,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 212,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 484,
+          "base": 2097364
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x660",
+      "name": "CONFIG.SPC",
+      "offset": 987136,
+      "sectors": 1928,
+      "size": 10752,
+      "checksum_stored": "0xc7105471",
+      "sha256": "eeb212f9a963090b73241c3c1feb88dbf827e7292e00c5fb2c917aa4d268a6cf",
+      "checksum_calc": "0xc7105471",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x680",
+      "name": "LEGAL.TXT",
+      "offset": 997888,
+      "sectors": 1949,
+      "size": 512,
+      "checksum_stored": "0x6a90d45b",
+      "sha256": "83e81d6680cb1a03180d693eca7110a03509f9b61f2c4c6e71341fb39f518df9",
+      "checksum_calc": "0x6a90d45b",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x6a0",
+      "name": "M_TYPE.TXT",
+      "offset": 998400,
+      "sectors": 1950,
+      "size": 512,
+      "checksum_stored": "0x3ed58da0",
+      "sha256": "3a3092a2ac06a430e03f07fc016ce0a9c1827f22dff23de8748c6572cccf4b0e",
+      "checksum_calc": "0x3ed58da0",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x6c0",
+      "name": "ALARM1.MP3",
+      "offset": 998912,
+      "sectors": 1951,
+      "size": 7680,
+      "checksum_stored": "0x0506cbc7",
+      "sha256": "3a24e8809273645e116ed2fed3633db5f8b568ea4bcfe171ebfb76cd4eba28cb",
+      "checksum_calc": "0x0506cbc7",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x6e0",
+      "name": "FMTOOL.CFG",
+      "offset": 1006592,
+      "sectors": 1966,
+      "size": 512,
+      "checksum_stored": "0x215e9098",
+      "sha256": "b66a1646c6d72bed08d896868115eded95a16f242a3588c12fcb2f818950a921",
+      "checksum_calc": "0x215e9098",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x700",
+      "name": "SETTING.INI",
+      "offset": 1007104,
+      "sectors": 1967,
+      "size": 512,
+      "checksum_stored": "0x243ffc13",
+      "sha256": "f2bc4ec01ccc0895cb30a4fcd25d5b4dcc1252e8d22a32cd61795539920ff74f",
+      "checksum_calc": "0x243ffc13",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x720",
+      "name": "EF.BIN",
+      "offset": 1007616,
+      "sectors": 1968,
+      "size": 65536,
+      "checksum_stored": "0xb41337db",
+      "sha256": "eebc353cf6cd17adcc0cac1e347a551feec686e27ea9b253aa1e3f6827972464",
+      "checksum_calc": "0xb41337db",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x740",
+      "name": "UK.BIN",
+      "offset": 1073152,
+      "sectors": 2096,
+      "size": 512,
+      "checksum_stored": "0x56815361",
+      "sha256": "91f3017455cb4a35e4d9b7bce6a095e5efa572e8d03ab7eba2f69d56fc2eb444",
+      "checksum_calc": "0x56815361",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x760",
+      "name": "DRV_UI.DRV",
+      "offset": 1073664,
+      "sectors": 2097,
+      "size": 64512,
+      "checksum_stored": "0x802044d3",
+      "sha256": "5473a59b2af3c3601515b47d5c85efe1125731d6306d79de20f0f9c728fd2c74",
+      "checksum_calc": "0x802044d3",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 6,
+        "code": {
+          "offset": 2048,
+          "size": 8032,
+          "base": 1144576
+        },
+        "data": {
+          "offset": 10240,
+          "size": 44,
+          "base": 2115584
+        },
+        "bss": {
+          "size": 484,
+          "base": 2115628
+        },
+        "init": "0x3000c01",
+        "exit": "0x3000d0f",
+        "export": "0x1195d4",
+        "extra": {
+          "offset": 12288,
+          "size": 29696
+        }
+      }
+    },
+    {
+      "dir_offset": "0x780",
+      "name": "KEY.DRV",
+      "offset": 1138176,
+      "sectors": 2223,
+      "size": 14336,
+      "checksum_stored": "0xe322e44e",
+      "sha256": "0fbd0d8a2fa9922a862ac74369355f9a64305ab895ac4059b871ade5dad854df",
+      "checksum_calc": "0xe322e44e",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 9,
+        "code": {
+          "offset": 2048,
+          "size": 1224,
+          "base": 1123840
+        },
+        "data": {
+          "offset": 4096,
+          "size": 100,
+          "base": 2109568
+        },
+        "bss": {
+          "size": 16,
+          "base": 2109668
+        },
+        "init": "0xc800497",
+        "exit": "0xc820401",
+        "export": "0x2030b8",
+        "extra": {
+          "offset": 6144,
+          "size": 8192
+        }
+      }
+    },
+    {
+      "dir_offset": "0x7a0",
+      "name": "DRV_I2C.DRV",
+      "offset": 1152512,
+      "sectors": 2251,
+      "size": 7168,
+      "checksum_stored": "0x11b85f68",
+      "sha256": "d71ee972c61f6a919084b7ce276b134faa0c9dcd6712daa7205c329b78711401",
+      "checksum_calc": "0x11b85f68",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 10,
+        "code": {
+          "offset": 2048,
+          "size": 1468,
+          "base": 3148800
+        },
+        "data": {
+          "offset": 4096,
+          "size": 44,
+          "base": 3150268
+        },
+        "init": "0x15000001",
+        "exit": "0x15000007",
+        "export": "0x3011bc"
+      }
+    },
+    {
+      "dir_offset": "0x7c0",
+      "name": "DRV_FM.DRV",
+      "offset": 1159680,
+      "sectors": 2265,
+      "size": 11264,
+      "checksum_stored": "0xa7007cbe",
+      "sha256": "d8b2eab5ef373d8253af366b98cb0b7d7e71ee692614e585eb6e2b7df0f219be",
+      "checksum_calc": "0xa7007cbe",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 8,
+        "code": {
+          "offset": 2048,
+          "size": 1620,
+          "base": 3145728
+        },
+        "data": {
+          "offset": 4096,
+          "size": 84,
+          "base": 2099968
+        },
+        "bss": {
+          "size": 156,
+          "base": 2100052
+        },
+        "init": "0x14000001",
+        "exit": "0x140000a1",
+        "export": "0x200b10",
+        "extra": {
+          "offset": 6144,
+          "size": 7168
+        }
+      }
+    },
+    {
+      "dir_offset": "0x7e0",
+      "name": "DATA.DIC",
+      "offset": 1170944,
+      "sectors": 2287,
+      "size": 3847680,
+      "checksum_stored": "0xe2472393",
+      "sha256": "185c273b5b48e388ed8802a3cc2989f72fc2f94298cf1ab43141404a46a4dbc0",
+      "checksum_calc": "0xe2472393",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x800",
+      "name": "LIST.DIC",
+      "offset": 5018624,
+      "sectors": 9802,
+      "size": 134144,
+      "checksum_stored": "0xcadc802f",
+      "sha256": "1e1e9abb402627f8445613fb8c821ef38f377ffe79d3e660dd1bb773d5eb9395",
+      "checksum_calc": "0xcadc802f",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x820",
+      "name": "VHEAD.DIC",
+      "offset": 5152768,
+      "sectors": 10064,
+      "size": 430592,
+      "checksum_stored": "0x922b144e",
+      "sha256": "e9b1eb269328c9d6b6cbbaa9a9e61a9e1e616caedf2b64215389a996fafcc2a0",
+      "checksum_calc": "0x922b144e",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x840",
+      "name": "V936GBK.TBL",
+      "offset": 5583360,
+      "sectors": 10905,
+      "size": 131072,
+      "checksum_stored": "0xdb79befb",
+      "sha256": "7817b78c08bfce1ebbc92cca8e61aa3a32a0854d77bcd896bb113d995de53749",
+      "checksum_calc": "0xdb79befb",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x860",
+      "name": "V950BIG.TBL",
+      "offset": 5714432,
+      "sectors": 11161,
+      "size": 131072,
+      "checksum_stored": "0x8e666ccb",
+      "sha256": "d1289a71eb8e7f0d03ea21e919f7608d09645b2c941c52463d7556b3d048115f",
+      "checksum_calc": "0x8e666ccb",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x880",
+      "name": "V932JIS.TBL",
+      "offset": 5845504,
+      "sectors": 11417,
+      "size": 131072,
+      "checksum_stored": "0xb4c382b5",
+      "sha256": "ced8108fc65982ebac7f797936f2e6a6a03fa7567d6a1c09f28a8ae6bf2344aa",
+      "checksum_calc": "0xb4c382b5",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x8a0",
+      "name": "V949KOR.TBL",
+      "offset": 5976576,
+      "sectors": 11673,
+      "size": 131072,
+      "checksum_stored": "0x29d1330c",
+      "sha256": "dd267983437448c9ace13660fd622273468b36389c93f7e1ba815e4409300180",
+      "checksum_calc": "0x29d1330c",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x8c0",
+      "name": "V874.TBL",
+      "offset": 6107648,
+      "sectors": 11929,
+      "size": 131072,
+      "checksum_stored": "0x9fdcb700",
+      "sha256": "5ab841897646a78d581eddc7682ff461f2b58a49b79ddd055eb11192960842c9",
+      "checksum_calc": "0x9fdcb700",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x8e0",
+      "name": "V1250.TBL",
+      "offset": 6238720,
+      "sectors": 12185,
+      "size": 512,
+      "checksum_stored": "0x8ef12e7a",
+      "sha256": "083e8699d4ea3429b02b429a7f25b809849cf81e2116ef4ed0d4b96eb34ef90a",
+      "checksum_calc": "0x8ef12e7a",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x900",
+      "name": "V1251.TBL",
+      "offset": 6239232,
+      "sectors": 12186,
+      "size": 512,
+      "checksum_stored": "0x3598c3fb",
+      "sha256": "b1ce72e8de9ab26261094800e12f0eb3cdd2c35a23667aefad6669164a603bf3",
+      "checksum_calc": "0x3598c3fb",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x920",
+      "name": "V1252.TBL",
+      "offset": 6239744,
+      "sectors": 12187,
+      "size": 512,
+      "checksum_stored": "0x7ebb2670",
+      "sha256": "0048a1d8df12622c52e110e4bd0b4da053b1e0be5ba70d92c0233763d1be53f9",
+      "checksum_calc": "0x7ebb2670",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x940",
+      "name": "V1253.TBL",
+      "offset": 6240256,
+      "sectors": 12188,
+      "size": 512,
+      "checksum_stored": "0xf4fa75a0",
+      "sha256": "097593b13c9f6206acad41030446caf6f292c9b734a5ab7a4975c21574bfc90b",
+      "checksum_calc": "0xf4fa75a0",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x960",
+      "name": "V1254.TBL",
+      "offset": 6240768,
+      "sectors": 12189,
+      "size": 512,
+      "checksum_stored": "0x7f4225ff",
+      "sha256": "52c57e6a29dd1c1bbe58a19de2f94374440080b833a7b2f0ce61164a1e7c851a",
+      "checksum_calc": "0x7f4225ff",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x980",
+      "name": "V1255.TBL",
+      "offset": 6241280,
+      "sectors": 12190,
+      "size": 512,
+      "checksum_stored": "0xe6bfc591",
+      "sha256": "a11dfae23379da61e918f23bbf66f896ac4ef2b2debf032f5e0971085cbe2a90",
+      "checksum_calc": "0xe6bfc591",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x9a0",
+      "name": "V1256.TBL",
+      "offset": 6241792,
+      "sectors": 12191,
+      "size": 512,
+      "checksum_stored": "0x5b450a5e",
+      "sha256": "544c3592214b8762df16607b99334d4d53df3148f5b79ab787992271f78ba593",
+      "checksum_calc": "0x5b450a5e",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x9c0",
+      "name": "V1257.TBL",
+      "offset": 6242304,
+      "sectors": 12192,
+      "size": 512,
+      "checksum_stored": "0x77022cfb",
+      "sha256": "6c47fd11e87361031ba004e3f3ef5056be0bbf97df14f6e3b21377bd30f41d6e",
+      "checksum_calc": "0x77022cfb",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x9e0",
+      "name": "FTBL_GB.$$$",
+      "offset": 6242816,
+      "sectors": 12193,
+      "size": 131072,
+      "checksum_stored": "0xfa18b331",
+      "sha256": "64457750f23071891362735c63d2e848947358465a266c5f6f25f46a3831171c",
+      "checksum_calc": "0xfa18b331",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xa00",
+      "name": "FTBL_B5.$$$",
+      "offset": 6373888,
+      "sectors": 12449,
+      "size": 131072,
+      "checksum_stored": "0xed601754",
+      "sha256": "910b29871d48150dc9ed4a463dd98a072e034647d58ebc8f39e51b5551fa5b60",
+      "checksum_calc": "0xed601754",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xa20",
+      "name": "FTBL_JP.$$$",
+      "offset": 6504960,
+      "sectors": 12705,
+      "size": 131072,
+      "checksum_stored": "0x32e13e50",
+      "sha256": "6e136b6ea92ab7209c410dd4cc20ae96f55f4a836f473af654490d9e8aab0121",
+      "checksum_calc": "0x32e13e50",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xa40",
+      "name": "FTBL_KR.$$$",
+      "offset": 6636032,
+      "sectors": 12961,
+      "size": 131072,
+      "checksum_stored": "0x38384327",
+      "sha256": "501500a570fcf58758c0f6f8abc125511de62680baf2c7fb4cb4bd6d1228b677",
+      "checksum_calc": "0x38384327",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xa60",
+      "name": "874L.TBL",
+      "offset": 6767104,
+      "sectors": 13217,
+      "size": 64000,
+      "checksum_stored": "0xfbfafd25",
+      "sha256": "29ad6e7674baf73d1ae9c3113eebf4adf7cab5b7b23b62e0bcc7be2e7b76116e",
+      "checksum_calc": "0xfbfafd25",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xa80",
+      "name": "1250L.TBL",
+      "offset": 6831104,
+      "sectors": 13342,
+      "size": 8704,
+      "checksum_stored": "0x3e313a04",
+      "sha256": "9f245c2ef41315dc05df1c62fd06d41358b565558dad7598a4072c8eda2e9064",
+      "checksum_calc": "0x3e313a04",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xaa0",
+      "name": "1251L.TBL",
+      "offset": 6839808,
+      "sectors": 13359,
+      "size": 8704,
+      "checksum_stored": "0x3c203b74",
+      "sha256": "2e637e40655355ef3a795fe32f9f5e91e5e392614abb6a055c17391e963cb9fa",
+      "checksum_calc": "0x3c203b74",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xac0",
+      "name": "1252L.TBL",
+      "offset": 6848512,
+      "sectors": 13376,
+      "size": 8704,
+      "checksum_stored": "0x3c1f3c16",
+      "sha256": "b2eac7b2e16dffbdca19a44c1c964d986f58d4356f0077176f11775b80451d1a",
+      "checksum_calc": "0x3c1f3c16",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xae0",
+      "name": "1253L.TBL",
+      "offset": 6857216,
+      "sectors": 13393,
+      "size": 64000,
+      "checksum_stored": "0xfc9000dd",
+      "sha256": "6758b5e5658f7ed6ab5a60a89ae3516a46ab0ad9e1b24e7bc953a51ea95b5d45",
+      "checksum_calc": "0xfc9000dd",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xb00",
+      "name": "1254L.TBL",
+      "offset": 6921216,
+      "sectors": 13518,
+      "size": 8704,
+      "checksum_stored": "0x3ca23b93",
+      "sha256": "6dcec32568b495368e5e423bdc243af1857d1a520625a7488daf7b7d16159e4b",
+      "checksum_calc": "0x3ca23b93",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xb20",
+      "name": "1255L.TBL",
+      "offset": 6929920,
+      "sectors": 13535,
+      "size": 64000,
+      "checksum_stored": "0xf9e9fde4",
+      "sha256": "9afef87e5969a1e6b10abae854c0a08b91376648b8bf8f65b57130d1778e6325",
+      "checksum_calc": "0xf9e9fde4",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xb40",
+      "name": "1256L.TBL",
+      "offset": 6993920,
+      "sectors": 13660,
+      "size": 8704,
+      "checksum_stored": "0x3a583b27",
+      "sha256": "be431fd44b7c1b541cc673fb844edb27c4249177a12512aa425fb9fe7ff1f125",
+      "checksum_calc": "0x3a583b27",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xb60",
+      "name": "1257L.TBL",
+      "offset": 7002624,
+      "sectors": 13677,
+      "size": 64000,
+      "checksum_stored": "0xff0dff74",
+      "sha256": "21f30325ec47ee814cf078aac5cd3c4c24506099b67055dc5b88c565fbf86748",
+      "checksum_calc": "0xff0dff74",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xb80",
+      "name": "UNICODE.FON",
+      "offset": 7066624,
+      "sectors": 13802,
+      "size": 2162688,
+      "checksum_stored": "0xaa5c17a6",
+      "sha256": "4ebc2bed57ac29ab145c11455d4a5ae67a4bce7aae07cfd14676b4ffbadb1c85",
+      "checksum_calc": "0xaa5c17a6",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xba0",
+      "name": "UNICODEL.FON",
+      "offset": 9229312,
+      "sectors": 18026,
+      "size": 4784128,
+      "checksum_stored": "0x1d606007",
+      "sha256": "2aabc61546520dbd6825e54ed725cf7040767e50978940b0f89cdda62ee229e9",
+      "checksum_calc": "0x1d606007",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xbc0",
+      "name": "MAINMENU.STY",
+      "offset": 14013440,
+      "sectors": 27370,
+      "size": 550912,
+      "checksum_stored": "0x3a8afea7",
+      "sha256": "e463ee0df9a3bd80b09fbc5c382815c3a429711eb6b8e53dd02af58089d3afcf",
+      "checksum_calc": "0x3a8afea7",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xbe0",
+      "name": "MUSIC.STY",
+      "offset": 14564352,
+      "sectors": 28446,
+      "size": 848896,
+      "checksum_stored": "0x81bd26a3",
+      "sha256": "9a8300d785d7e823b07ad3f83b3b1281de71b45ca50e1f08c23d45778961a7cc",
+      "checksum_calc": "0x81bd26a3",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xc00",
+      "name": "VIDEO.STY",
+      "offset": 15413248,
+      "sectors": 30104,
+      "size": 55808,
+      "checksum_stored": "0x5adbc5e3",
+      "sha256": "7396b6f998f514145164ecdfb158567cac586d42e0b8a63b7c7bf9434aa8646b",
+      "checksum_calc": "0x5adbc5e3",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xc20",
+      "name": "PICTURE.STY",
+      "offset": 15469056,
+      "sectors": 30213,
+      "size": 59904,
+      "checksum_stored": "0x0a8491ae",
+      "sha256": "263e52c23f5a00996792faa3dcb36f2b4efc45a424e1acac81c7cde66e5dc014",
+      "checksum_calc": "0x0a8491ae",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xc40",
+      "name": "BROWSER.STY",
+      "offset": 15528960,
+      "sectors": 30330,
+      "size": 27136,
+      "checksum_stored": "0x33aeed67",
+      "sha256": "a250a4c2522edc276d4e2083284ddffd3ecb0c13c124f241be558122c8051bfe",
+      "checksum_calc": "0x33aeed67",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xc60",
+      "name": "EBOOK.STY",
+      "offset": 15556096,
+      "sectors": 30383,
+      "size": 339456,
+      "checksum_stored": "0x5879878c",
+      "sha256": "39c4fb5170bd79edb705e91838fef2f18322fd4aaf2384e7b20ae76b91a7ce3b",
+      "checksum_calc": "0x5879878c",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xc80",
+      "name": "PLAYLIST.STY",
+      "offset": 15895552,
+      "sectors": 31046,
+      "size": 108544,
+      "checksum_stored": "0xf7db66e1",
+      "sha256": "187d11b30f741bf5cae0036535ba0a7c7d9259616e8b6b744c3ffa3944435297",
+      "checksum_calc": "0xf7db66e1",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xca0",
+      "name": "TOOLS.STY",
+      "offset": 16004096,
+      "sectors": 31258,
+      "size": 557568,
+      "checksum_stored": "0x0a2a0a38",
+      "sha256": "9d6f537776a4d641cef886ad7ce69689d2ee38e6504a4e70ab2063a64a5c6647",
+      "checksum_calc": "0x0a2a0a38",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xcc0",
+      "name": "UDISK.STY",
+      "offset": 16561664,
+      "sectors": 32347,
+      "size": 66560,
+      "checksum_stored": "0x5a275a0b",
+      "sha256": "4770bb2d41f6fcdcb61ff9b8423c51619e86ca8bf6cd2ddf34c974e41dee338c",
+      "checksum_calc": "0x5a275a0b",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xce0",
+      "name": "ALARM.STY",
+      "offset": 16628224,
+      "sectors": 32477,
+      "size": 140288,
+      "checksum_stored": "0xb2b9edc0",
+      "sha256": "9002b4453808f73d5a23e0e6d64e730b908c9561218cbff858386f99649abe70",
+      "checksum_calc": "0xb2b9edc0",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xd00",
+      "name": "RECORD.STY",
+      "offset": 16768512,
+      "sectors": 32751,
+      "size": 545280,
+      "checksum_stored": "0x283a2b09",
+      "sha256": "fdb485ff2d6ff29004d42c5d3da40ca3a306e47742750b3c679ab87c2535aadf",
+      "checksum_calc": "0x283a2b09",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xd20",
+      "name": "RADIO.STY",
+      "offset": 17313792,
+      "sectors": 33816,
+      "size": 419840,
+      "checksum_stored": "0xe2011727",
+      "sha256": "6f00003f9c353e56dcea0ba83ead205dc16d2876bb57beff8b21785cdac06192",
+      "checksum_calc": "0xe2011727",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xd40",
+      "name": "END.STY",
+      "offset": 17733632,
+      "sectors": 34636,
+      "size": 43008,
+      "checksum_stored": "0x40bafa45",
+      "sha256": "5a3d41e6ba615fd023c315d9938999fa7fc38f07c8cd28b31aceb80a86b76fd1",
+      "checksum_calc": "0x40bafa45",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xd60",
+      "name": "WORKSTEP.STY",
+      "offset": 17776640,
+      "sectors": 34720,
+      "size": 205312,
+      "checksum_stored": "0xabe6e7b1",
+      "sha256": "92a32f6e3621626fb5c15bda6b88b5d8255e01592814f2581333f530dfb7e7f0",
+      "checksum_calc": "0xabe6e7b1",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xd80",
+      "name": "MAINMENU.MCG",
+      "offset": 17981952,
+      "sectors": 35121,
+      "size": 512,
+      "checksum_stored": "0xec625bc5",
+      "sha256": "b0398746a679fa93ff30c64c25aa61b6cd586bebbf1f1197fb18e434583bdc28",
+      "checksum_calc": "0xec625bc5",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xda0",
+      "name": "VIDEO.MCG",
+      "offset": 17982464,
+      "sectors": 35122,
+      "size": 3584,
+      "checksum_stored": "0x4011a900",
+      "sha256": "39686263fac6a7daf250a8172786d6fcc060842d817a7660feec947f1b8f81a0",
+      "checksum_calc": "0x4011a900",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xdc0",
+      "name": "PICTURE.MCG",
+      "offset": 17986048,
+      "sectors": 35129,
+      "size": 16384,
+      "checksum_stored": "0x9797ab74",
+      "sha256": "897b93019d79558c710d611b2225f2de8e7a75bf9876b8bc4cabb5a6ddd60678",
+      "checksum_calc": "0x9797ab74",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xde0",
+      "name": "BROWSER.MCG",
+      "offset": 18002432,
+      "sectors": 35161,
+      "size": 2048,
+      "checksum_stored": "0x11b10175",
+      "sha256": "d15f020943e6764d253c0b1862fe079bbb1dab3e1d4161351e92e6e1aaf2b3c3",
+      "checksum_calc": "0x11b10175",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xe00",
+      "name": "SETTING.MCG",
+      "offset": 18004480,
+      "sectors": 35165,
+      "size": 33280,
+      "checksum_stored": "0x2310f3f1",
+      "sha256": "8ba6f292c1b56c44171e1ef8ff38cca4567c568ae52e9a4aee663883d47e10c6",
+      "checksum_calc": "0x2310f3f1",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xe20",
+      "name": "EBOOK.MCG",
+      "offset": 18037760,
+      "sectors": 35230,
+      "size": 18432,
+      "checksum_stored": "0x83c1e336",
+      "sha256": "34fa094795eb7e4049312df6a3b2f08c5453483aa698a2cc34999c3f9cafd41c",
+      "checksum_calc": "0x83c1e336",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xe40",
+      "name": "TOOLS.MCG",
+      "offset": 18056192,
+      "sectors": 35266,
+      "size": 7168,
+      "checksum_stored": "0xdbee3a57",
+      "sha256": "e2341e4b7ca0a496fdb18963f4ec029120cbfa6c14a3394ff59edc9303fc2463",
+      "checksum_calc": "0xdbee3a57",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xe60",
+      "name": "RECORD.MCG",
+      "offset": 18063360,
+      "sectors": 35280,
+      "size": 25600,
+      "checksum_stored": "0xb67a1fd6",
+      "sha256": "e9243185bd6a08e335ac799a6c491a76890cb5708eaa8c7ea698c96ee5140924",
+      "checksum_calc": "0xb67a1fd6",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xe80",
+      "name": "RADIO.MCG",
+      "offset": 18088960,
+      "sectors": 35330,
+      "size": 3584,
+      "checksum_stored": "0xf7b75bf5",
+      "sha256": "c0ca437767eeb53770e37b4818761f248af01cebb485940e5b10343156de9f55",
+      "checksum_calc": "0xf7b75bf5",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xea0",
+      "name": "BT.MCG",
+      "offset": 18092544,
+      "sectors": 35337,
+      "size": 2048,
+      "checksum_stored": "0xf17d6314",
+      "sha256": "0dab810ae066a248937e1abebd32b9cfce4e0dbac3fe520bbf6894e80c38e7f3",
+      "checksum_calc": "0xf17d6314",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xec0",
+      "name": "BT_BQB.MCG",
+      "offset": 18094592,
+      "sectors": 35341,
+      "size": 2048,
+      "checksum_stored": "0x4a240f06",
+      "sha256": "fb32b87c5b9394a09fe3f384bc0988fef0591f1896591823c67f8d6a1cbb4400",
+      "checksum_calc": "0x4a240f06",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xee0",
+      "name": "WORKSTEP.MCG",
+      "offset": 18096640,
+      "sectors": 35345,
+      "size": 3072,
+      "checksum_stored": "0xa94fd7b3",
+      "sha256": "aa84f3d2141c9cb8af91dcda297919fcf4cd602d8e29f4c6af6e942e53085b3e",
+      "checksum_calc": "0xa94fd7b3",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0xf00",
+      "name": "MANAGER.AP",
+      "offset": 18099712,
+      "sectors": 35351,
+      "size": 22528,
+      "checksum_stored": "0x6189904d",
+      "sha256": "bff2aadd7713e9ca0bd775b336162b0b0453054f047f9b54dadba9b4f7526c4d",
+      "checksum_calc": "0x6189904d",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 3,
+        "code": {
+          "offset": 10240,
+          "size": 536,
+          "base": 1127936
+        },
+        "data": {
+          "offset": 12288,
+          "size": 8,
+          "base": 1128472
+        },
+        "init": "0x113601",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0xf20",
+      "name": "CONFIG.AP",
+      "offset": 18122240,
+      "sectors": 35395,
+      "size": 90112,
+      "checksum_stored": "0xb78142d0",
+      "sha256": "9e60355e976f3d1cf284ee40a1f4992a5e4b2d5f01b937ce048cb37efebd6994",
+      "checksum_calc": "0xb78142d0",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 564,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 260,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 672,
+          "base": 2097412
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0xf40",
+      "name": "MAINMENU.AP",
+      "offset": 18212352,
+      "sectors": 35571,
+      "size": 140288,
+      "checksum_stored": "0x99de1350",
+      "sha256": "d7301d69d67c26b86b4587ca968f3e4333d4fb24446569b529bcf647a47baa9f",
+      "checksum_calc": "0x99de1350",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 20480,
+          "size": 1064,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 22528,
+          "size": 288,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 1088,
+          "base": 2097440
+        },
+        "init": "0x18001001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0xf60",
+      "name": "MUSIC.AP",
+      "offset": 18352640,
+      "sectors": 35845,
+      "size": 197632,
+      "checksum_stored": "0x463fc8d9",
+      "sha256": "6cb596969116ee47a81a856b761b34582f8104fdd7ef9662667f3705438e29d8",
+      "checksum_calc": "0x463fc8d9",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 1556,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 440,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 1484,
+          "base": 2097592
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0xf80",
+      "name": "MENGINE.AP",
+      "offset": 18550272,
+      "sectors": 36231,
+      "size": 88064,
+      "checksum_stored": "0x07005c4c",
+      "sha256": "0cc303864d5b30a59322c8609c39c26c872543c385e3ddc65274a7b990751f86",
+      "checksum_calc": "0x07005c4c",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 2,
+        "code": {
+          "offset": 10240,
+          "size": 1480,
+          "base": 1116160
+        },
+        "data": {
+          "offset": 12288,
+          "size": 248,
+          "base": 2099200
+        },
+        "bss": {
+          "size": 828,
+          "base": 2099448
+        },
+        "init": "0x110801",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0xfa0",
+      "name": "BROWSER.AP",
+      "offset": 18638336,
+      "sectors": 36403,
+      "size": 117760,
+      "checksum_stored": "0xee77a002",
+      "sha256": "4b57c57fc9595731e847230cc1df2fde77af83b68ba9ea80794721065a992173",
+      "checksum_calc": "0xee77a002",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 1688,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 272,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 708,
+          "base": 2097424
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0xfc0",
+      "name": "PICTURE.AP",
+      "offset": 18756096,
+      "sectors": 36633,
+      "size": 125952,
+      "checksum_stored": "0x0a2c14f5",
+      "sha256": "2d2b3d13a3ff44a53726540bdaca51dd624d41fd801e9a8d3260810b3e8a7620",
+      "checksum_calc": "0x0a2c14f5",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 1568,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 300,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 748,
+          "base": 2097452
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0xfe0",
+      "name": "UDISK.AP",
+      "offset": 18882048,
+      "sectors": 36879,
+      "size": 37888,
+      "checksum_stored": "0x4993c012",
+      "sha256": "45174273853513fe124981960da8cc393ae1c634d69847edad9fc6c8b19d5cf0",
+      "checksum_calc": "0x4993c012",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 17036,
+          "base": 1083392
+        },
+        "data": {
+          "offset": 28672,
+          "size": 1648,
+          "base": 1100428
+        },
+        "bss": {
+          "size": 556,
+          "base": 1102076
+        },
+        "init": "0x108801",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x1000",
+      "name": "SETTING.AP",
+      "offset": 18919936,
+      "sectors": 36953,
+      "size": 94208,
+      "checksum_stored": "0x011a2b6f",
+      "sha256": "38dcbd3121fc117c11f3101e869af9330805fefb3ae94fea32cb1a5b3106a56b",
+      "checksum_calc": "0x011a2b6f",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 564,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 308,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 744,
+          "base": 2097460
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x1020",
+      "name": "VIDEO.AP",
+      "offset": 19014144,
+      "sectors": 37137,
+      "size": 129024,
+      "checksum_stored": "0x120b0360",
+      "sha256": "c46d9ae4fc565287f1b225b36cec2fa30568f26e1ac7360162eff698b6a4e53d",
+      "checksum_calc": "0x120b0360",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 2076,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 14336,
+          "size": 404,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 816,
+          "base": 2097556
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x1040",
+      "name": "PLAYLIST.AP",
+      "offset": 19143168,
+      "sectors": 37389,
+      "size": 110592,
+      "checksum_stored": "0x2614eb03",
+      "sha256": "7f0ab9e636d3e6e2b5069c3e46df06a8dae5c5ff5ca272d9854df3d2a835183f",
+      "checksum_calc": "0x2614eb03",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 1576,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 392,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 1388,
+          "base": 2097544
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x1060",
+      "name": "EBOOK.AP",
+      "offset": 19253760,
+      "sectors": 37605,
+      "size": 133120,
+      "checksum_stored": "0xa2eff012",
+      "sha256": "44472674dd4ddf8b7969a78ce3a5a1f7e9431e72f9086b66c14e0658acc5a96a",
+      "checksum_calc": "0xa2eff012",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 1784,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 344,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 1360,
+          "base": 2097496
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x1080",
+      "name": "TOOLS.AP",
+      "offset": 19386880,
+      "sectors": 37865,
+      "size": 119808,
+      "checksum_stored": "0xb58d0d5e",
+      "sha256": "ec83af438f80ade7293de4d053764b750e62168cb958dbae6d283c780f80ac00",
+      "checksum_calc": "0xb58d0d5e",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 844,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 504,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 924,
+          "base": 2097656
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x10a0",
+      "name": "ALARM.AP",
+      "offset": 19506688,
+      "sectors": 38099,
+      "size": 117760,
+      "checksum_stored": "0xeee9e8af",
+      "sha256": "02792185fcce5ff8fc479b4c06ecab0029c14c01b8a95804045645e2d5692ea3",
+      "checksum_calc": "0xeee9e8af",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 564,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 272,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 712,
+          "base": 2097424
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x10c0",
+      "name": "RADIO.AP",
+      "offset": 19624448,
+      "sectors": 38329,
+      "size": 90112,
+      "checksum_stored": "0x415f4206",
+      "sha256": "bdfc1e88d185d63f3b3cbfdd58ac1ae5b31e0696b0c3e0e58842affc9c743e45",
+      "checksum_calc": "0x415f4206",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 1548,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 212,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 940,
+          "base": 2097364
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x10e0",
+      "name": "FMENGINE.AP",
+      "offset": 19714560,
+      "sectors": 38505,
+      "size": 23552,
+      "checksum_stored": "0xc144dd79",
+      "sha256": "a282cfe73e84045c26eb5b077a4f33b9bfff069b77fb8ab94ef0de150a89f77a",
+      "checksum_calc": "0xc144dd79",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 2,
+        "code": {
+          "offset": 10240,
+          "size": 1288,
+          "base": 1116160
+        },
+        "data": {
+          "offset": 12288,
+          "size": 64,
+          "base": 2099200
+        },
+        "init": "0x110801",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x1100",
+      "name": "RECORD.AP",
+      "offset": 19738112,
+      "sectors": 38551,
+      "size": 133120,
+      "checksum_stored": "0x90f848f8",
+      "sha256": "17900f9f0a8e829ff9cf3bf23b39334b067d9be3f38417bbaec5a53ae4a78228",
+      "checksum_calc": "0x90f848f8",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 1428,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 316,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 1040,
+          "base": 2097468
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x1120",
+      "name": "WORKSTEP.AP",
+      "offset": 19871232,
+      "sectors": 38811,
+      "size": 68608,
+      "checksum_stored": "0xf6663fc4",
+      "sha256": "ec6233e3217dadb1b26028cf37dfa58a8c5f7537eae871cb87476f4588b73369",
+      "checksum_calc": "0xf6663fc4",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 564,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 152,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 512,
+          "base": 2097304
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x1140",
+      "name": "BT.AP",
+      "offset": 19939840,
+      "sectors": 38945,
+      "size": 72704,
+      "checksum_stored": "0xe9e3983c",
+      "sha256": "8370ae04da1fc3162049bb4e16de469cf839afe7ce47631a324d56f7f74bc094",
+      "checksum_calc": "0xe9e3983c",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 1,
+        "code": {
+          "offset": 10240,
+          "size": 564,
+          "base": 1114112
+        },
+        "data": {
+          "offset": 12288,
+          "size": 168,
+          "base": 2097152
+        },
+        "bss": {
+          "size": 1280,
+          "base": 2097320
+        },
+        "init": "0x110001",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x1160",
+      "name": "BTENGINE.AP",
+      "offset": 20012544,
+      "sectors": 39087,
+      "size": 37888,
+      "checksum_stored": "0x7e34f3b4",
+      "sha256": "753e9c94484271fa6cbcf0b138c8b19b258ca266ee01d32812109aafd0e5d386",
+      "checksum_calc": "0x7e34f3b4",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x50",
+        "type_char": "P",
+        "group": 2,
+        "code": {
+          "offset": 10240,
+          "size": 4368,
+          "base": 1107968
+        },
+        "data": {
+          "offset": 16384,
+          "size": 96,
+          "base": 1107200
+        },
+        "bss": {
+          "size": 672,
+          "base": 1107296
+        },
+        "init": "0x10e801",
+        "exit": "0x0",
+        "export": "0x0"
+      }
+    },
+    {
+      "dir_offset": "0x1180",
+      "name": "COMMON.STY",
+      "offset": 20050432,
+      "sectors": 39161,
+      "size": 3766272,
+      "checksum_stored": "0xd32b3a6d",
+      "sha256": "cd678df15253d12fe269850d9d19529c0d722ddccd943ab31584b0f257415072",
+      "checksum_calc": "0xd32b3a6d",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x11a0",
+      "name": "SETTING.STY",
+      "offset": 23816704,
+      "sectors": 46517,
+      "size": 526848,
+      "checksum_stored": "0x889500da",
+      "sha256": "1cebc8dec9c2bbbfcd91208596be615595ce073a04b3a6517847c1b589104c21",
+      "checksum_calc": "0x889500da",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x11c0",
+      "name": "CONFIG.STY",
+      "offset": 24343552,
+      "sectors": 47546,
+      "size": 219136,
+      "checksum_stored": "0x2e0ffd6e",
+      "sha256": "5aac22878b0c85e7a00c0ccf200d8da444522230c8dbc1a8644154ebc5e59751",
+      "checksum_calc": "0x2e0ffd6e",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x11e0",
+      "name": "DRV_LCD.DRV",
+      "offset": 24562688,
+      "sectors": 47974,
+      "size": 9216,
+      "checksum_stored": "0x8dcd423e",
+      "sha256": "e89a25160053fb8c46f3f5a012082832c7cb2c1a5b9186cfc2a38d9f4dcea627",
+      "checksum_calc": "0x8dcd423e",
+      "checksum_ok": true,
+      "yqhx": {
+        "version": "4.0",
+        "type_byte": "0x44",
+        "type_char": "D",
+        "group": 7,
+        "code": {
+          "offset": 2048,
+          "size": 1628,
+          "base": 1152768
+        },
+        "data": {
+          "offset": 4096,
+          "size": 76,
+          "base": 2109056
+        },
+        "init": "0x13800001",
+        "exit": "0x13800041",
+        "export": "0x202e94"
+      }
+    },
+    {
+      "dir_offset": "0x1200",
+      "name": "CONFIG.TXT",
+      "offset": 24571904,
+      "sectors": 47992,
+      "size": 11776,
+      "checksum_stored": "0x19c56786",
+      "sha256": "063f99d42ef9df477c892406b6c7891749724afbb8cd95bc3846f5cdbd607616",
+      "checksum_calc": "0x19c56786",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x1220",
+      "name": "CONFIG.BIN",
+      "offset": 24583680,
+      "sectors": 48015,
+      "size": 2560,
+      "checksum_stored": "0x717cc0ca",
+      "sha256": "27549843c3904f7b015f1cee2242a82db49fe892a2cdea3d37667e5b7e6f71c7",
+      "checksum_calc": "0x717cc0ca",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x1240",
+      "name": "MUSIC.MCG",
+      "offset": 24586240,
+      "sectors": 48020,
+      "size": 42496,
+      "checksum_stored": "0x7b918e90",
+      "sha256": "78c9551747abb2f3e23fcd6679830c3b12e8e0ddc3176aa84a6a47b583808f54",
+      "checksum_calc": "0x7b918e90",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x1260",
+      "name": "LOGO.STY",
+      "offset": 24628736,
+      "sectors": 48103,
+      "size": 43008,
+      "checksum_stored": "0x2e9070dd",
+      "sha256": "fe5d0f4593348a21b2f226d54493a5ab0360f9ebe231abdfb2b8a75ca446a241",
+      "checksum_calc": "0x2e9070dd",
+      "checksum_ok": true
+    },
+    {
+      "dir_offset": "0x1280",
+      "name": "BT.STY",
+      "offset": 24671744,
+      "sectors": 48187,
+      "size": 145920,
+      "checksum_stored": "0x4370414f",
+      "sha256": "130ed3343b2acf49bbd5aecc121198fb375f8951a43cb9f7cbbef0382393c2db",
+      "checksum_calc": "0x4370414f",
+      "checksum_ok": true
+    }
+  ],
+  "problems": [],
+  "by_extension": {
+    "$$$": {
+      "count": 4,
+      "files": [
+        "FTBL_GB.$$$",
+        "FTBL_B5.$$$",
+        "FTBL_JP.$$$",
+        "FTBL_KR.$$$"
+      ]
+    },
+    "AL": {
+      "count": 17,
+      "files": [
+        "MMM_ID.AL",
+        "MMM_MP.AL",
+        "MMM_MR.AL",
+        "MMM_VP.AL",
+        "ADMP3.AL",
+        "ADAAC.AL",
+        "ADFLAC.AL",
+        "ADAPE.AL",
+        "ADOGG.AL",
+        "ADWMA.AL",
+        "ADWAV.AL",
+        "AEWAV.AL",
+        "AEMP3.AL",
+        "APDAE.AL",
+        "FWDEC.AL",
+        "APENC.AL",
+        "APENC_AB.AL"
+      ]
+    },
+    "AP": {
+      "count": 21,
+      "files": [
+        "FWUPDATE.AP",
+        "MANAGER.AP",
+        "CONFIG.AP",
+        "MAINMENU.AP",
+        "MUSIC.AP",
+        "MENGINE.AP",
+        "BROWSER.AP",
+        "PICTURE.AP",
+        "UDISK.AP",
+        "SETTING.AP",
+        "VIDEO.AP",
+        "PLAYLIST.AP",
+        "EBOOK.AP",
+        "TOOLS.AP",
+        "ALARM.AP",
+        "RADIO.AP",
+        "FMENGINE.AP",
+        "RECORD.AP",
+        "WORKSTEP.AP",
+        "BT.AP",
+        "BTENGINE.AP"
+      ]
+    },
+    "BIN": {
+      "count": 7,
+      "files": [
+        "KER_TEXT.BIN",
+        "KER_INIT.BIN",
+        "KER_DATA.BIN",
+        "FMTDATA.BIN",
+        "EF.BIN",
+        "UK.BIN",
+        "CONFIG.BIN"
+      ]
+    },
+    "CFG": {
+      "count": 1,
+      "files": [
+        "FMTOOL.CFG"
+      ]
+    },
+    "DIC": {
+      "count": 3,
+      "files": [
+        "DATA.DIC",
+        "LIST.DIC",
+        "VHEAD.DIC"
+      ]
+    },
+    "DRV": {
+      "count": 17,
+      "files": [
+        "KERNEL.DRV",
+        "CARD.DRV",
+        "CARDS.DRV",
+        "NAND.DRV",
+        "UHOST.DRV",
+        "FAT32N.DRV",
+        "FAT16N.DRV",
+        "EXFATN.DRV",
+        "FAT32S.DRV",
+        "FAT16S.DRV",
+        "EXFATS.DRV",
+        "AUD_DEV.DRV",
+        "DRV_UI.DRV",
+        "KEY.DRV",
+        "DRV_I2C.DRV",
+        "DRV_FM.DRV",
+        "DRV_LCD.DRV"
+      ]
+    },
+    "FON": {
+      "count": 2,
+      "files": [
+        "UNICODE.FON",
+        "UNICODEL.FON"
+      ]
+    },
+    "INI": {
+      "count": 1,
+      "files": [
+        "SETTING.INI"
+      ]
+    },
+    "MCG": {
+      "count": 13,
+      "files": [
+        "MAINMENU.MCG",
+        "VIDEO.MCG",
+        "PICTURE.MCG",
+        "BROWSER.MCG",
+        "SETTING.MCG",
+        "EBOOK.MCG",
+        "TOOLS.MCG",
+        "RECORD.MCG",
+        "RADIO.MCG",
+        "BT.MCG",
+        "BT_BQB.MCG",
+        "WORKSTEP.MCG",
+        "MUSIC.MCG"
+      ]
+    },
+    "MP3": {
+      "count": 1,
+      "files": [
+        "ALARM1.MP3"
+      ]
+    },
+    "SPC": {
+      "count": 1,
+      "files": [
+        "CONFIG.SPC"
+      ]
+    },
+    "STY": {
+      "count": 20,
+      "files": [
+        "UPGRADE.STY",
+        "MAINMENU.STY",
+        "MUSIC.STY",
+        "VIDEO.STY",
+        "PICTURE.STY",
+        "BROWSER.STY",
+        "EBOOK.STY",
+        "PLAYLIST.STY",
+        "TOOLS.STY",
+        "UDISK.STY",
+        "ALARM.STY",
+        "RECORD.STY",
+        "RADIO.STY",
+        "END.STY",
+        "WORKSTEP.STY",
+        "COMMON.STY",
+        "SETTING.STY",
+        "CONFIG.STY",
+        "LOGO.STY",
+        "BT.STY"
+      ]
+    },
+    "TBL": {
+      "count": 22,
+      "files": [
+        "V936GBK.TBL",
+        "V950BIG.TBL",
+        "V932JIS.TBL",
+        "V949KOR.TBL",
+        "V874.TBL",
+        "V1250.TBL",
+        "V1251.TBL",
+        "V1252.TBL",
+        "V1253.TBL",
+        "V1254.TBL",
+        "V1255.TBL",
+        "V1256.TBL",
+        "V1257.TBL",
+        "874L.TBL",
+        "1250L.TBL",
+        "1251L.TBL",
+        "1252L.TBL",
+        "1253L.TBL",
+        "1254L.TBL",
+        "1255L.TBL",
+        "1256L.TBL",
+        "1257L.TBL"
+      ]
+    },
+    "TXT": {
+      "count": 3,
+      "files": [
+        "LEGAL.TXT",
+        "M_TYPE.TXT",
+        "CONFIG.TXT"
+      ]
+    }
+  },
+  "yqhx_modules": {
+    "count": 55,
+    "by_group": {
+      "0": 17,
+      "1": 19,
+      "2": 4,
+      "3": 3,
+      "4": 2,
+      "5": 2,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 2,
+      "15": 1
+    },
+    "by_type": {
+      "D": 18,
+      "A": 16,
+      "P": 21
+    }
+  }
+}

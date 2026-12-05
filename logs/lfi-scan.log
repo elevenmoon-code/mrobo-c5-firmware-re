@@ -1,0 +1,80 @@
+0x200: "KERNEL.DRV", offset = 0x2000, size = 0x12200
+yqhx v4.0, type = 'D', group = 15
+code: offset = 0x200, size = 0x3f94, base = 0x119f80
+data: offset = 0x5200, size = 0x2c8, base = 0x201e00
+init = 0x0, exit = 0x0, export = 0x108001
+extra: offset = 0x6600, size = 0xa200
+0x220: "KER_TEXT.BIN", offset = 0x14200, size = 0x4000
+0x240: "KER_INIT.BIN", offset = 0x18200, size = 0xa00
+0x260: "KER_DATA.BIN", offset = 0x18c00, size = 0x400
+0x280: "FMTDATA.BIN", offset = 0x19000, size = 0x1c00
+0x2a0: "CARD.DRV", offset = 0x1ac00, size = 0x3000
+yqhx v4.0, type = 'D', group = 1
+code: offset = 0x800, size = 0xe34, base = 0x11e200
+data: offset = 0x1800, size = 0x8, base = 0x203600
+bss: size = 0x68, base = 0x203608
+init = 0x8800989, exit = 0x10800051, export = 0x11f014
+extra: offset = 0x2000, size = 0x2800
+0x2c0: "CARDS.DRV", offset = 0x1dc00, size = 0x3000
+yqhx v4.0, type = 'D', group = 1
+code: offset = 0x800, size = 0xbcc, base = 0x11e200
+data: offset = 0x1800, size = 0x8, base = 0x203600
+bss: size = 0x60, base = 0x203608
+init = 0x8800981, exit = 0x1080004b, export = 0x11edac
+extra: offset = 0x2000, size = 0x2800
+0x2e0: "NAND.DRV", offset = 0x20c00, size = 0x2400
+yqhx v4.0, type = 'D', group = 0
+code: offset = 0x800, size = 0x34, base = 0x203000
+init = 0x8020955, exit = 0x802099f, export = 0x203000
+extra: offset = 0x1000, size = 0x1400
+0x300: "UHOST.DRV", offset = 0x23000, size = 0x5400
+yqhx v4.0, type = 'D', group = 2
+code: offset = 0x800, size = 0xff8, base = 0xbfc36000
+data: offset = 0x1800, size = 0x294, base = 0x9fc24400
+bss: size = 0x4c, base = 0x9fc1bc00
+init = 0x12024c00, exit = 0x120a4c00, export = 0xbfc36c1c
+extra: offset = 0x2000, size = 0x3400
+0x320: "FAT32N.DRV", offset = 0x28400, size = 0xac00
+yqhx v4.0, type = 'D', group = 3
+code: offset = 0x800, size = 0x226c, base = 0x301200
+data: offset = 0x3000, size = 0x44, base = 0x202f00
+bss: size = 0x7f0, base = 0x201200
+init = 0x98004e9, exit = 0x98004d9, export = 0x302f74
+extra: offset = 0x3800, size = 0x4c00
+0x340: "FAT16N.DRV", offset = 0x33000, size = 0xac00
+yqhx v4.0, type = 'D', group = 4
+code: offset = 0x800, size = 0x226c, base = 0x301200
+data: offset = 0x3000, size = 0x44, base = 0x202f00
+bss: size = 0x7f0, base = 0x201200
+init = 0xa0004e9, exit = 0xa0004d9, export = 0x302f74
+extra: offset = 0x3800, size = 0x4c00
+0x360: "EXFATN.DRV", offset = 0x3dc00, size = 0xa400
+yqhx v4.0, type = 'D', group = 5
+code: offset = 0x800, size = 0x21e8, base = 0x301200
+data: offset = 0x3000, size = 0x38, base = 0x202f00
+bss: size = 0x800, base = 0x201200
+init = 0xa8004e9, exit = 0xa8004d9, export = 0x3030ec
+extra: offset = 0x3800, size = 0x4c00
+0x380: "FAT32S.DRV", offset = 0x48000, size = 0x9400
+yqhx v4.0, type = 'D', group = 3
+code: offset = 0x800, size = 0x775c, base = 0x123800
+data: offset = 0x8000, size = 0x44, base = 0x12c000
+bss: size = 0x7f0, base = 0x12b800
+init = 0x126585, exit = 0x124b55, export = 0x12aa64
+extra: offset = 0x8800, size = 0x8c00
+0x3a0: "FAT16S.DRV", offset = 0x51400, size = 0x9400
+yqhx v4.0, type = 'D', group = 4
+code: offset = 0x800, size = 0x775c, base = 0x123800
+data: offset = 0x8000, size = 0x44, base = 0x12c000
+bss: size = 0x7f0, base = 0x12b800
+init = 0x126585, exit = 0x124b55, export = 0x12aa64
+extra: offset = 0x8800, size = 0x8c00
+0x3c0: "EXFATS.DRV", offset = 0x5a800, size = 0x9400
+yqhx v4.0, type = 'D', group = 5
+code: offset = 0x800, size = 0x7444, base = 0x123800
+data: offset = 0x8000, size = 0x38, base = 0x12c000
+bss: size = 0x800, base = 0x12b800
+init = 0x1269cd, exit = 0x124c45, export = 0x12a948
+extra: offset = 0x8800, size = 0x8c00
+0x3e0: "AUD_DEV.DRV", offset = 0x63c00, size = 0x9000
+yqhx v4.0, type = 'D', group = 11

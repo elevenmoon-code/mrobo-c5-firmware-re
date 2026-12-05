@@ -1,0 +1,5 @@
+guess: chip = ATJ2157
+result (18):
+00 43 41 44 46 55 44 30 51 41 00 00 00 00 00 00  |.CADFUD0QA......|
+00 00                                            |..|
+dump_mem: 0x00100000, target: 0x20000, read: 0x20000

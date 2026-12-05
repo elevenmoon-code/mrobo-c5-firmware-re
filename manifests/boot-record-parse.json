@@ -1,0 +1,51 @@
+{
+  "mbrec0": {
+    "file_bytes": 1024,
+    "sha256": "ea9c1e767e2eca8f87fdb725a1a8f6ef32e310188b57a3eece1de639a2a7f22c",
+    "marker_at_0x02": "0x5a",
+    "head_64_hex": "92d65a030410032a04180000000100200148854601480047001810006d10100031b14a1e814b9a5c801a1a46525c10447047002000e0401cb0f5a06ffbd37047",
+    "brec_rowaddr_units": {
+      "copy0": 3,
+      "copy1": 4
+    },
+    "psec": 16,
+    "b1": 3,
+    "b2": 42,
+    "rsize": 4,
+    "b4": 24,
+    "b5": 0,
+    "cmd_fe": 0,
+    "pages_per_block": 256,
+    "page_bytes": 8192,
+    "h8_rowaddr_row_unit": 256,
+    "block_bytes": 2097152,
+    "brec_rowaddr": {
+      "copy0": 768,
+      "copy1": 1024
+    }
+  },
+  "brec0": {
+    "file_bytes": 88576,
+    "sha256": "17f625672e1ec968c30b7c8b6a612fceac9b048d00cb1f4f13cf81f11ae39c80",
+    "brec_sectors": 92,
+    "brec2_sectors": 173,
+    "brec_bytes_by_header": 47104,
+    "brec2_bytes_by_header": 88576,
+    "firmware_sectors": 48472,
+    "firmware_bytes": 24817664,
+    "firmware_sectors_hex": "0xbd58",
+    "nblock": 4096,
+    "checksum_stored": "0xca0b",
+    "checksum_calc": "0x0000",
+    "checksum_ok": true,
+    "tags_present": 148
+  },
+  "mbrec1.bin": {
+    "bytes": 1024,
+    "sha256": "ea9c1e767e2eca8f87fdb725a1a8f6ef32e310188b57a3eece1de639a2a7f22c"
+  },
+  "brec1.bin": {
+    "bytes": 88576,
+    "sha256": "17f625672e1ec968c30b7c8b6a612fceac9b048d00cb1f4f13cf81f11ae39c80"
+  }
+}

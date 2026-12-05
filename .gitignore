@@ -1,0 +1,12 @@
+# never commit firmware binaries or extracted assets
+*.bin
+*.img
+*.gz
+*.zip
+*.elf
+*.o
+unpacked/
+ui/
+artifacts/
+__pycache__/
+*.pyc
