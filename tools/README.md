@@ -20,3 +20,4 @@
 | `sty_strings.py` | 提取 STY kind=1 的 UTF-16LE 语言字符串表（28 语言槽）。 |
 | `config_tool.py` | 解析/修改 CONFIG.BIN（cfg 容器 + range/enum/string 编码），支持 --set 打补丁。 |
 | `lfi_repack.py` | LFI 重打包：等长替换文件并重算逐文件/目录/头三层校验。 |
+| `sty_patch.py` | 原地替换 STY 语言表中的一条 UTF-16LE 文案（长度不超槽位，不改文件大小）。 |
