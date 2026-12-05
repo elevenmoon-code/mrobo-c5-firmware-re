@@ -47,7 +47,8 @@
 │   ├─ 13_CONFIG_BIN编译格式.md            cfg 容器、range/enum/string 编码、安全改法
 │   ├─ 14_LFI重打包.md                    等长替换 + 三层校验，round-trip 哈希一致
 │   ├─ 15_改UI文案全链路演示.md           改文案→重打包→读回，全链路验证
-│   └─ 16_变长重打包.md                   任意尺寸替换与 payload 重排（研究用镜像）
+│   ├─ 16_变长重打包.md                   任意尺寸替换与 payload 重排（研究用镜像）
+│   └─ 17_交付终检报告.md                 15/15 自动检查全过
 ├─ tools/
 │   ├─ extract_atj2157.py          实机提取驱动（分阶段可重跑）
 │   ├─ build_arm_payloads.py       Zig 交叉编译 ARM payload
