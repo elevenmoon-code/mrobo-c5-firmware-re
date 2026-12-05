@@ -40,7 +40,8 @@
 │   ├─ 06_模块结构与字符串交叉引用.md  模块布局、STY 引用、.LIB 表定位
 │   ├─ 07_内核加载器与模块注册表.md  加载器、AP 注册表、内核服务表
 │   ├─ 08_模块体量、SVC与overlay证据.md  overlay thunk、SVC ABI、KER_INIT 入口
-│   └─ 09_SVC系统调用表.md                KER_DATA 256 项分发表 + 首批函数命名
+│   ├─ 09_SVC系统调用表.md                KER_DATA 256 项分发表 + 首批函数命名
+│   └─ 10_内核启动路径与RAM布局.md         KER_INIT 启动流程、内核数据区、0x12xxxx 疑点
 ├─ tools/
 │   ├─ extract_atj2157.py          实机提取驱动（分阶段可重跑）
 │   ├─ build_arm_payloads.py       Zig 交叉编译 ARM payload
