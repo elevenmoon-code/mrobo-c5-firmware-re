@@ -1,0 +1,88 @@
+{
+  "generated": "2026-12-05T16:0x+08:00",
+  "page_size": 8192,
+  "pages_per_block": 256,
+  "tag_to_phys": {
+    "14": 37,
+    "15": 38,
+    "16": 39,
+    "17": 40,
+    "18": 41,
+    "19": 42,
+    "20": 43,
+    "21": 44,
+    "22": 45,
+    "23": 46,
+    "12": 53,
+    "0": 4066,
+    "13": 4067,
+    "1": 4068,
+    "2": 4069,
+    "3": 4070,
+    "4": 4071,
+    "5": 4072,
+    "6": 4073,
+    "7": 4074,
+    "8": 4075,
+    "9": 4076,
+    "10": 4077,
+    "11": 4078
+  },
+  "copyA_phys": [
+    4066,
+    4068,
+    4069,
+    4070,
+    4071,
+    4072,
+    4073,
+    4074,
+    4075,
+    4076,
+    4077,
+    4078
+  ],
+  "copyB_phys": [
+    53,
+    4067,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "copyA_matches_raw_copy1": true,
+  "copyB_matches_raw_copy2": true,
+  "files": [
+    {
+      "name": "rawndan-block0000-9blk.bin",
+      "bytes": 18874368,
+      "sha256": "3db838cd2e2922ad054e5fd4ded5cce57ac9131f7d3eda29bc3f2815323fd9ce"
+    },
+    {
+      "name": "rawndan-block0035-2blk.bin",
+      "bytes": 4194304,
+      "sha256": "b3bda715a997a0dcd478228278886588c58f1f41fccd8e52a4db716c2362f88b"
+    },
+    {
+      "name": "rawndan-block0037-10blk.bin",
+      "bytes": 20971520,
+      "sha256": "cc6472d842dadc1a158d905a538d2bb28aa4c684af93bf9c954aabbf8bc36d8d"
+    },
+    {
+      "name": "rawndan-block0053-1blk.bin",
+      "bytes": 2097152,
+      "sha256": "c9ee86725f882099917eeb5e4203121e3be08ed1a1b8adc591b60f742aeefe12"
+    },
+    {
+      "name": "rawndan-block4066-13blk.bin",
+      "bytes": 27262976,
+      "sha256": "707c8df8244e57aaa4c9b6019f2d15416f8401864f91cecc51de3e6edf692ef7"
+    }
+  ]
+}
