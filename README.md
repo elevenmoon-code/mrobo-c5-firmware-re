@@ -97,3 +97,19 @@ python tools/sty_tool.py extract unpacked/LOGO.STY out --png
 ## License
 
 原创工具与文档：**MIT**（见 LICENSE）。固件及任何提取出的二进制资产不在此列。
+
+---
+
+## ⚠️ 2026-12-06 更新：固件与失败升级包已公开（含变砖事故）
+
+应机主要求，仓库现已包含完整固件转储、构建工具和**导致设备变砖的升级包本体**：
+
+- 入口：[`firmware-and-failure/README.md`](firmware-and-failure/README.md)
+- 变砖事故与根因：[`FAILED_UPGRADE_WARNING.md`](firmware-and-failure/FAILED_UPGRADE_WARNING.md)
+- 失败包：`firmware-and-failure/UPGRADE_v2_full_BRICKED.bin`
+  （sha256 `7DC0D80A204048D90DC43C83F2C67092A0306434CAD5CA444C336299B27D37F6`）
+- 恢复镜像：`firmware-and-failure/dumps/rawndan-block0000-9blk.bin`（blocks 0..8，含 OOB）
+
+事故一句话：升级包写入 `MBREC` 条目时把 block0 page0 写坏（校验 stored 0x2763 / calc 0xE72F），
+BROM 校验失败后直接进 ADFU，设备黑屏；ATJ2157 的 BROM **不能** program NAND，
+软件无法回写，只能拆机用 NAND 编程器恢复。详见警告文档。

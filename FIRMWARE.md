@@ -66,3 +66,12 @@ Copyright (c) 2013 Actions Semiconductor Co., Ltd. All rights reserved.
 ---
 
 *本文件只解释取舍，不构成法律意见。*
+
+---
+
+## 2026-12-06 更新
+
+原“不含固件本体”的约定已被机主解除：固件转储与失败升级包已发布到
+[`firmware-and-failure/`](firmware-and-failure/)，并附带变砖事故说明
+（[`FAILED_UPGRADE_WARNING.md`](firmware-and-failure/FAILED_UPGRADE_WARNING.md)）。
+此前“公开风险”的担忧已由本次真实变砖事故坐实，读者请勿重蹈覆辙。
